@@ -1,0 +1,15 @@
+This packages uses a some other emacs packages which must me installed first.
+In particular:
+ * emacs-test-unit: for unit testing.
+ * emacs-load-relative: for internal program linking
+ * emacs-loc-changes: for tracking line locations in a buffer
+
+Installing each is the same process:
+
+bc. for pkg in emacs-{test-unit,load-relative,loc-changes,dbgr} ; do 
+     echo Trying to install ${pkg}...
+     git clone http://github.com/rocky/${pkg}.git
+     (cd $pkg && \
+         sh ./autogen.sh && ./configure && make && make check && sudo make install
+     )
+   done
