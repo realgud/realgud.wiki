@@ -13,3 +13,5 @@ bc. for pkg in emacs-{test-unit,load-relative,loc-changes,dbgr} ; do
          sh ./autogen.sh && ./configure && make && make check && sudo make install
      )
    done
+
+If you want all to have all dependent modules put under a single github repository using git submodules see "Andrea Crotti's fork":http://github.com/AndreaCrotti/emacs-dbgr/network . If you do this, you will have to some make small adjustments to the shell code above.
