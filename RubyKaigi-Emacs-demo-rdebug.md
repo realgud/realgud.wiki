@@ -27,3 +27,15 @@ Let me step a statement and you will see the location in both the source code an
 Note that the call-stack windows show that we are now at line 18 and  the source code fringe arrow has been updated.
 
 Let me step over the entire line shown here using the command "next" and you will see that the values of "a" and "b" updated. Right now the values are nil.
+
+Instead of running commands in a commmand-line window, you can run commands inside the source-code window. There is minor mode that allows single key-strokes to run debugger commands. This is called rdebug-short-key-mode. Let me show that.
+
+`M-x rdebug-short-key-mode`
+
+Notice the "ShortKeys" indicator and also notice the file is now read only. [points to %%].
+
+Now when I hit the space bar, I step a statement. And down in the bottom message area I see the debugger command that was run. 
+
+Notice the call-stack window now has two entries: an entry to reflect that I am in the gcd method and an entry for the place where I called gcd.
+
+To set a breakpoint I type "b". Breakpoints are enabled by default but to toggle the breakpoint from enabled to disabled I type "t". Type "t" again and the breakpoint is enabled.

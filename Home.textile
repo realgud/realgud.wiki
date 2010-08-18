@@ -2,3 +2,13 @@ Welcome to the emacs-dbgr wiki!
 
 * [[How to Install]]
 * [[Miscellaneous comments regarding this code]]
+
+
+# Presentations
+
+## Ruby Kaigi 2010
+
+* [[RubyKaigi-Emacs-demo-rdebug|rdebug transcript]]
+* [[emasc-rdebug.ogv|OGG video for rdebug]]
+
+
