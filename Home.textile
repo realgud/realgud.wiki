@@ -1,1 +1,4 @@
 Welcome to the emacs-dbgr wiki!
+
+* [[How to Install]]
+* [[Miscellaneous comments regarding this code]]
