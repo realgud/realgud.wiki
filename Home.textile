@@ -5,5 +5,14 @@ Welcome to the emacs-dbgr wiki!
 
 # Ruby Kaigi 2010 Presentation
 
- * [[rdebug video transcript| RubyKaigi-Emacs-demo-rdebug.md]]
- * [[OGG video of above|emacs-rdebug.ogv|]]
+ * Part 1 - rdebug
+     * [[rdebug video transcript|RubyKaigi2010/Emacs-demo-rdebug.md]]
+     * [[OGG video of above|RubyKaigi2010/emacs-rdebug.ogv]]
+
+ * Part 2 - rbdbgr
+     * [[rbdbgr video transcript|RubyKaigi2010/Emacs-demo-rbdbgr-part1.md]]
+     * [[OGG video of above|RubyKaigi2010/emacs-rbdbgr-part1.ogv]]
+
+ * Part 3 - rbdbgr from shell
+     * [[rbdbgr video transcript|RubyKaigi2010/Emacs-demo-rbdbgr-part2.md]]
+     * [[OGG video of above|RubyKaigi2010/emacs-rbdbgr-part2.ogv]]
