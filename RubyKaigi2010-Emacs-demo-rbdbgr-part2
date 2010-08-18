@@ -1,7 +1,9 @@
 ## What is this? 
+
 The following is a rough transcript of the [[third part of a short video presentation|RubyKaigi2010-emacs-rbdbgr-part2.ogv]] at Ruby Kaigi 2010.
 
 ## Transcript
+
 Previously, I have been running the debugger from the outset.  However in Ruby, the debugger is not often run initially. Instead it is called from inside a running program. Let me show briefly how use the Emacs interface in this situation.
 
 Here is a program where I have added a call to the Ruby 1.9 debugger.
