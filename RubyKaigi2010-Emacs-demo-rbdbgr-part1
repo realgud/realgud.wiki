@@ -1,10 +1,12 @@
+## What is this? 
+The following is a rough transcript of the [[second part of a short video presentation|RubyKaigi2010-emacs-rbdbgr-part1.ogv]] at Ruby Kaigi 2010.
+
+## Transcript
 Underneath, the rdebug Emacs interface I just showed you uses the "Grand Unified Debugger", or gud.el. But GUD has a number of issues that I kept running into. So I am rewriting the Emacs debugger interface from scratch. It accomodates the Ruby debuggers I'm involved with as well as a number of other debuggers.
 
 Shown [[here|http://wiki.github.com/rocky/emacs-dbgr/how-to-install]] is the link which describes how to install the Emacs code.
 
-To load the Emacs code after the Emacs package has been installed:
-
-`M-x load-library dbgr`
+To load the Emacs code after the Emacs package has been installed `M-x load-library dbgr`
 
 There are now several commands that have been added that all start `dbgr-`, such as `dbgr-rdebug`. There also are a few commands to invoke some of the debuggers which don't start `dbgr-`.
 
