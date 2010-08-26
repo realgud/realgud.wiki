@@ -10,11 +10,12 @@ Welcome to the emacs-dbgr wiki!
      ** [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rdebug]]
      ** [[OGG video of above|RubyKaigi2010-emacs-rdebug.ogv]]
  * Part 2 - rbdbgr
-     ** [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rbdbgr-part1]]
+     ** [[rbdbgr video transcript|RubyKaigi2010-Emacs-demo-rbdbgr-part1]]
+     ** [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rbdbgr-part1-ja]]
      ** [[OGG video of above|RubyKaigi2010-emacs-rbdbgr-part1.ogv]]
  * Part 3 - rbdbgr from shell
      ** [[rbdbgr video transcript|RubyKaigi2010-Emacs-demo-rbdbgr-part2]]
-     ** [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rbdbgr-part2]]
+     ** [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rbdbgr-part2-ja]]
      ** [[OGG video of above|RubyKaigi2010-emacs-rbdbgr-part2.ogv]]
 
-Translation courtesy of SAWADA Tadashi
+Translation courtesy of SAWADA Tadashi.
