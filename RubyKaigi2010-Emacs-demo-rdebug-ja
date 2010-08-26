@@ -33,4 +33,4 @@ Notice, in contrast to the rdebug interface, that the fringe arrow at the previo
 矢印が薄くなる効果は3段階まであります。ソースコード枠の方でも同様。Meta-↑で一つ前のポイントへ戻れます。Meta-↓で逆方向へ。
 and you see three levels of shading in the command window. That is also true in the source-code window. To see this, I type Meta-up arrow which adjusts the positions in both windows to the previous spots. And Meta-down arrow goes the other direction. [repeat] up ... down.
 
-Translation courtesy of SAWADA Tadashi
+Translation courtesy of SAWADA Tadashi.
