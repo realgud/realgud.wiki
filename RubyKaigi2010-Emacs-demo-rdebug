@@ -39,3 +39,5 @@ Now when I hit the space bar, I step a statement. And down in the bottom message
 Notice the call-stack window now has two entries: an entry to reflect that I am in the gcd method and an entry for the place where I called gcd.
 
 To set a breakpoint I type "b". Breakpoints are enabled by default but to toggle the breakpoint from enabled to disabled I type "t". Type "t" again and the breakpoint is enabled.
+
+Translation courtesy of SAWADA Tadashi

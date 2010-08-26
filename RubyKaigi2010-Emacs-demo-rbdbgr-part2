@@ -42,3 +42,5 @@ You are prompted for the name of a debugger. The debugger names you could list h
 Note the mode line now has the name of the debugger.
 
 And use `frame 0` to refresh the display.
+
+Translation courtesy of SAWADA Tadashi
