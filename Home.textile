@@ -3,7 +3,7 @@ Welcome to the emacs-dbgr wiki!
 * [[How to Install]]
 * [[Miscellaneous comments regarding this code]]
 
-# Ruby Kaigi 2010 Presentation
+h2. Ruby Kaigi 2010 Presentation
 
  * Part 1 - rdebug
      ** [[rdebug video transcript|RubyKaigi2010-Emacs-demo-rdebug]]
@@ -20,6 +20,6 @@ Welcome to the emacs-dbgr wiki!
 
 Translation courtesy of SAWADA Tadashi.
 
-# Debconf 2010 Lightning talk (using pydbgr)
+h2. Debconf 2010 Lightning talk (using pydbgr)
      ** [[Debconf 2010 video transcript|Debconf2010-Emacs-pydbgr]]
      ** [[OGG video of above|Debconf2010-emacs-pydbgr.ogv]]
