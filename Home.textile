@@ -20,3 +20,6 @@ Welcome to the emacs-dbgr wiki!
 
 Translation courtesy of SAWADA Tadashi.
 
+# Debconf 2010 Lightning talk (using pydbgr)
+     ** [[Debconf 2010 video transcript|Debconf2010-Emacs-demo-pydbgr]]
+     ** [[OGG video of above|Debconf2010-emacs-pydbgr.ogv]]
