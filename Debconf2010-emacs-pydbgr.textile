@@ -4,29 +4,29 @@ Shown is the link which describes how to install the Emacs package.
 
 To load the Emacs code after the Emacs package has been installed:
 
-`M-x load-library dbgr`
+@M-x load-library dbgr@
 
 There are now several commands that have been added that all start dbgr-. There also are a few commands to invoke some of the debuggers which don't start dbgr-.
 
 For demonstration, I'll use a new Python debugger that I've been working on. However the operation for the other debuggers is the same. To debug a Python program from the start, you can use the command "pydbgr"
 
-`M-x pydbgr gcd.py 3 5`
+@M-x pydbgr gcd.py 3 5@
 
 For the invocation that is suggested, the pydbgr command searches the invocation history. Failing to find anything there, we use the file of the current buffer if that is a Python buffer. Failing that, other Emacs buffers are searched for Python files. Finally, the current directory is scanned for a Python file. Here, I am picking up a prior invocation.
 
 I now have two windows, a debugger command window on the top and the source-code window on the bottom. Note there is an arrow in the fringe area of the source code window to show you the statement you are about to run. When I do a debugger "step" command, the fringe arrows are updated automatically.
 
-`step`
+@step@
 
 Note that the fringe arrow at the previous location has now faded a little bit. Another step...
 
-`step`
+@step@
 
 And you see three levels of shading in the command window. That is also true in the source-code window. To see this, I type Meta-up arrow which adjusts the positions in both windows to the previous spots. And Meta-down arrow goes the other direction. [repeat] up ... down.
 
 Instead of entering debugger commands in the command-line window you can also type them in the source-code window. There is minor mode that allows single key-strokes to run debugger commands. This is called dbgr-short-key-mode. Let me show that.
 
-`M-x dbgr-short-key-mode`
+@M-x dbgr-short-key-mode@
 
 Notice the "ShortKeys" indicator. (point to "shortkeys") and also notice the file is now read only. (point to %%).
 
@@ -40,7 +40,7 @@ To set a breakpoint I type "b". And to continue, which here will run until the b
 
 I ran the debugger from the outset here but in many dynamic languages the debugger is not run initally but instead called from inside a running program. Let me show very briefly how this works in this situation:
 
-`C-x C-f gcd-dbgcall.py`
+@C-x C-f gcd-dbgcall.py@
 
 This is how to call the debugger in the specific Python debugger I will use.
 ```
@@ -50,15 +50,15 @@ This is how to call the debugger in the specific Python debugger I will use.
 So I am now in the debugger.
 
 To attach the debugger here, use dbgr-track-mode
-`M-x dbgr-track-mode`
+@M-x dbgr-track-mode@
 
 You are prompted for the name of the debugger. Debuggers you could list here include a couple of Python debuggers, a couple of Ruby debuggers, gdb. And you can switch from one to the another. I will use pydbgr
 
-`pydbgr`
+@pydbgr@
 
 And use frame 0 to refresh the display:
 
-`frame 0`
+@frame 0@
 
 
 
