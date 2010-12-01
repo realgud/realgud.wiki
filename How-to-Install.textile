@@ -1,4 +1,4 @@
-This packages uses a some other emacs packages which must me installed first.
+This package uses a some other emacs packages which must be installed first.
 In particular:
  * emacs-test-unit: for unit testing.
  * emacs-load-relative: for internal program linking
