@@ -17,12 +17,12 @@ h2. Debuggers available
 
 Top-level debuggers
 
- *  Ruby 1.9 trepanning debugger: `M-x dbgr-trepan`
- *  Rubinius trepanning debugger: `M-x dbgr-trepanx`
- *  Bash debugger: `M-x dbr-bashdb`
- *  Z-shell debugger: `M-x dbgr-zshdb`
- *  Ruby-debug debugger: `M-x dbgr-rdebug`
- *  GDB: `M-x dbgr-gdb`
+ *  Ruby 1.9 trepanning debugger: @M-x dbgr-trepan@
+ *  Rubinius trepanning debugger: @M-x dbgr-trepanx@
+ *  Bash debugger: @M-x dbr-bashdb@
+ *  Z-shell debugger: @M-x dbgr-zshdb@
+ *  Ruby-debug debugger: @`M-x dbgr-rdebug@
+ *  GDB: @M-x dbgr-gdb@
 
 Except for _gdb_, there are function aliases to the names without @dbgr-@. For example:
 
