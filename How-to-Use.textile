@@ -9,8 +9,9 @@ To load the package:
 ```
 
 To unload the package
-``console
+```console
   M-x dbgr-unload-features
+```
 
 h2. Debuggers available
 
@@ -23,7 +24,7 @@ Top-level debuggers
  *  Ruby-debug debugger: `M-x dbgr-rdebug`
  *  GDB: `M-x dbgr-gdb`
 
-Except for _gdb_, there are function aliases to the names without `dbgr-'. For example:
+Except for _gdb_, there are function aliases to the names without @dbgr-@. For example:
 
 ```console
    M-x trepan
@@ -35,8 +36,8 @@ You can also attach a debugger tracking mode to an existing comint shell.  Insid
    M-x dbg-track-mode
 ```
 
-You will be asked for the name of a buffer. Use one of the names above without `dbgr-'. For example,
-trepan. 
+You will be asked for the name of a buffer. Use one of the names above without @dbgr-@. For example,
+_trepan_. 
 
 For gdb, in order to track source automatically, inside gdb issue:
 ```console
