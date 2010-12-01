@@ -1,4 +1,4 @@
-h1. Miscellaneous note on using.
+h1. Miscellaneous notes on using emacs-dbgr.
 
 h2. Loading and Unloading
 
