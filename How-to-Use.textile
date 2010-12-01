@@ -1,0 +1,69 @@
+h1. Miscellaneous note on using.
+
+h2. Loading and Unloading
+
+To load the package:
+
+```console
+  M-x load-library dbgr
+```
+
+To unload the package
+``console
+  M-x dbgr-unload-features
+
+h2. Debuggers available
+
+Top-level debuggers
+
+ *  Ruby 1.9 trepanning debugger: `M-x dbgr-trepan`
+ *  Rubinius trepanning debugger: `M-x dbgr-trepanx`
+ *  Bash debugger: `M-x dbr-bashdb`
+ *  Z-shell debugger: `M-x dbgr-zshdb`
+ *  Ruby-debug debugger: `M-x dbgr-rdebug`
+ *  GDB: `M-x dbgr-gdb`
+
+Except for _gdb_, there are function aliases to the names without `dbgr-'. For example:
+
+```console
+   M-x trepan
+```
+
+You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
+
+```console
+   M-x dbg-track-mode
+```
+
+You will be asked for the name of a buffer. Use one of the names above without `dbgr-'. For example,
+trepan. 
+
+For gdb, in order to track source automatically, inside gdb issue:
+```console
+   set annotate 1
+```
+
+h2. History Ring
+
+The debugger saves marks in a history ring at the places in source buffers that you have stopped at. To move around M-up and M-down in the debugger command buffer. (The command buffer is where you enter debugger commands which is attached to the debugger process. It is some sort of comint shell. 
+
+h2. Short-key mode
+  
+There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step over.
+
+
+h2. Editor marks in source buffer
+
+The editor uses marks in the source buffer. However if you edit the program and then restart the debugger you may need to clear these marks with 
+
+```console
+   M-x loc-change-clear-buffer
+```
+
+h2. Backtrace buffer
+
+Recently I've been working on a backtrace buffer. To get that set up, issue from a debugger command window
+
+```console
+   M-x dbgr-backtrace-init
+```
