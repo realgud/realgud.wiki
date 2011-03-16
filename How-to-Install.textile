@@ -2,8 +2,7 @@ h1. How to build and install emacs-dbgr
 
 h2. The easy way...
 
-If you are feeling lucky, you can try running the install script fromt the
-github repository:
+If you are feeling lucky, you can try running the install script from the github repository:
 
 ```console
     $ bash < <( curl https://github.com/rocky/emacs-dbgr/raw/master/install-from-git.sh )
