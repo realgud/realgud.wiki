@@ -21,7 +21,9 @@ Top-level debuggers
  *  Rubinius trepanning debugger: @M-x dbgr-trepanx@
  *  Bash debugger: @M-x dbr-bashdb@
  *  Z-shell debugger: @M-x dbgr-zshdb@
- *  Ruby-debug debugger: @`M-x dbgr-rdebug@
+ *  Korn Shell debugger: @M-x dbgr-kshdb@
+ *  Ruby-debug debugger: @M-x dbgr-rdebug@
+ *  Python pydbgr debugger: @M-x dbgr-pydbgr@
  *  GDB: @M-x dbgr-gdb@
 
 Except for _gdb_, there are function aliases to the names without @dbgr-@. For example:
