@@ -23,6 +23,7 @@ Top-level debuggers
  *  Z-shell debugger: @M-x dbgr-zshdb@
  *  Korn Shell debugger: @M-x dbgr-kshdb@
  *  Ruby-debug debugger: @M-x dbgr-rdebug@
+ *  GNU Make debugger: @M-x dbg-remake@
  *  Python pydbgr debugger: @M-x dbgr-pydbgr@
  *  GDB: @M-x dbgr-gdb@
 
@@ -52,7 +53,9 @@ The debugger saves marks in a history ring at the places in source buffers that 
 
 h2. Short-key mode
   
-There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step over.
+There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step through. 
+
+The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use @<Ctrl-insert>@. 
 
 
 h2. Editor marks in source buffer
