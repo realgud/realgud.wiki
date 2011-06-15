@@ -5,7 +5,7 @@ h2. The easy way...
 If you are feeling lucky, you can try running the install script from the github repository:
 
 ```console
-    $ bash < <( curl https://github.com/rocky/emacs-dbgr/raw/master/install-from-git.sh )
+    $ bash < <( curl https://raw.github.com/rocky/emacs-dbgr/master/install-from-git.sh )
 ```
 
 h2. The full instructions...
