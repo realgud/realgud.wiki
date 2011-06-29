@@ -1,5 +1,11 @@
 h1. How to build and install emacs-dbgr
 
+h2. Prerequisites
+
+ * Emacs, of course. Version 23 or better
+ * _autoconf_ and _autoreconf_ to build the configure script. Usually _autoreconf_ comes with an "autoconf" package
+ * GNU Make -- or even better "remake":http//bashdb.sf.net/remake
+  
 h2. The easy way...
 
 If you are feeling lucky, you can try running the install script from the github repository:
