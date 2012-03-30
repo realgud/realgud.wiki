@@ -4,6 +4,10 @@ Welcome to the emacs-dbgr wiki!
 * [[Miscellaneous comments regarding this code]]
 * [[Miscellaneous notes on using emacs-dbgr|How to Use]]
 
+h2. Debconf 2010 Lightning talk (using pydbgr)
+     ** [[Debconf 2010 video transcript|Debconf2010-Emacs-pydbgr]]
+     ** [[OGG video of above|Debconf2010-emacs-pydbgr.ogv]]
+
 h2. Ruby Kaigi 2010 Presentation
 
  * Part 1 - rdebug
@@ -20,9 +24,5 @@ h2. Ruby Kaigi 2010 Presentation
      ** [[OGG video of above|RubyKaigi2010-emacs-rbdbgr-part2.ogv]]
 
 Translation courtesy of SAWADA Tadashi.
-
-h2. Debconf 2010 Lightning talk (using pydbgr)
-     ** [[Debconf 2010 video transcript|Debconf2010-Emacs-pydbgr]]
-     ** [[OGG video of above|Debconf2010-emacs-pydbgr.ogv]]
 
 fn1. rdbgr is the older name for the trepanning debugger
