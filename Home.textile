@@ -2,7 +2,7 @@ Welcome to the emacs-dbgr wiki!
 
 * [[How to Install]]
 * [[Miscellaneous comments regarding this code]]
-* [[Miscellaneous notes on using emacs-dbgr|How to Use]]
+* [[Notes on using emacs-dbgr|How to Use]]
 
 h2. Debconf 2010 Lightning talk (using pydbgr)
      ** [[Debconf 2010 video transcript|Debconf2010-Emacs-pydbgr]]
