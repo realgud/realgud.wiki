@@ -2,7 +2,7 @@ Some of the important changes -- at least for me. These  make a big difference i
 
 First, I now have "load-relative and require-relative"://github.com/rocky/emacs-load-relative/ functions which don't require me fiddling with load-path to do the internal linking of the program. Using Emacs load-path variable may be okay for finding an initial Emacs package to load, but is clumsy, cumbersome and unreliable as a way for the package to find its internal sub-modules.
 
-Second, I have switched unit testing from elk-test.el to code based off of Phil Hagelberg's "behave.el"://http://github.com/rocky/emacs-dbgr/blob/master/test/behave.el.
+Second, I have switched unit testing from elk-test.el to "emacs-test-unit":http://github.com/rocky/emacs-test-unit . 
 
 By removing gud.el, a lot of the globalness has gone away.
 
