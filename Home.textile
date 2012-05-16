@@ -4,6 +4,18 @@ Welcome to the emacs-dbgr wiki!
 * [[Miscellaneous comments regarding this code]]
 * [[Notes on using emacs-dbgr|How to Use]]
 
+h2. 2012 NYC talks
+
+h3. Joint Lisp and Emacs meetup --Writing Large-Scale Emacs Code
+
+     ** "slides":http://rocky.github.com/NYC-Lisp-Elisp-talk
+     ** "talk text":https://github.com/rocky/ro
+
+h3. Emacs meetup -- What Makes Good (Elisp) Code?
+
+     ** "slides":http://rocky.github.com/NYC-Lisp-Elisp-talk
+     ** "talk text":https://github.com/rocky/rocky.github.com/wiki/NYC-Elisp-talk</a>
+
 h2. Debconf 2010 Lightning talk (using pydbgr)
      ** [[Debconf 2010 video transcript|Debconf2010-Emacs-pydbgr]]
      ** [[OGG video of above|Debconf2010-emacs-pydbgr.ogv]]
