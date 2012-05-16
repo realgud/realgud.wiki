@@ -22,6 +22,9 @@ Top-level debuggers
  *  Bash debugger: @M-x dbr-bashdb@
  *  Z-shell debugger: @M-x dbgr-zshdb@
  *  Korn Shell debugger: @M-x dbgr-kshdb@
+ *  Stock Python debugger: @M-x pdb@
+ *  Stock Perl debugger: @M-x dbgr-perl@
+ *  Trepan Perl debugger: @M-x dbgr-trepanpl@
  *  Ruby-debug debugger: @M-x dbgr-rdebug@
  *  GNU Make debugger: @M-x dbg-remake@
  *  Python pydbgr debugger: @M-x dbgr-pydbgr@
