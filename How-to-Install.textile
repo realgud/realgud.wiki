@@ -18,7 +18,8 @@ h2. The full instructions...
 
 This package uses some other emacs packages which must be installed first.
 In particular:
- * emacs-test-unit: for unit testing.
+ * emacs-test-simple: for unit testing.
+ * emacs-test-unit: unit testing older tests (will remove this soon I hope)
  * emacs-load-relative: for internal program linking
  * emacs-loc-changes: for tracking line locations in a buffer
 
