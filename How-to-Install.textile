@@ -24,7 +24,7 @@ In particular:
 
 Installing each is the same process:
 
-bc. for pkg in emacs-{test-unit,load-relative,loc-changes,dbgr} ; do 
+bc. for pkg in emacs-{test-unit,test-simple,load-relative,loc-changes,dbgr} ; do 
      echo Trying to install ${pkg}...
      git clone http://github.com/rocky/${pkg}.git
      (cd $pkg && \
