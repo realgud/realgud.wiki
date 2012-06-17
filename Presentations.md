@@ -25,11 +25,11 @@ Ruby Kaigi 2010 Presentation
     * [[rdebug video transcript|RubyKaigi2010-Emacs-demo-rdebug]]
     * [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rdebug-ja]]
     * [[OGG video of above|RubyKaigi2010-emacs-rdebug.ogv]]
-* Part 2 - [rbdbgr] [1] 
+* Part 2 - [rbdbgr][1] 
     * [[rbdbgr video transcript|RubyKaigi2010-Emacs-demo-rbdbgr-part1]]
     * [[transcript with Japanese translation|Rubykaigi2010-Emacs-demo-rbdbgr-part1-ja]]
     * [[OGG video of above|RubyKaigi2010-emacs-rbdbgr-part1.ogv]]
-* Part 3 - [rbdbgr] [1] from shell
+* Part 3 - [rbdbgr][1] from shell
     * [[rbdbgr video transcript|RubyKaigi2010-Emacs-demo-rbdbgr-part2]]
     * [[transcript with Japanese translation|RubyKaigi2010-Emacs-demo-rbdbgr-part2-ja]]
     * [[OGG video of above|RubyKaigi2010-emacs-rbdbgr-part2.ogv]]
