@@ -1,6 +1,7 @@
 Welcome to the emacs-dbgr wiki!
 
 * [[How to Install]]
+* [[How to Use]]
 * [[Miscellaneous comments regarding this code]]
 * [[Notes on using emacs-dbgr|How to Use]]
 
