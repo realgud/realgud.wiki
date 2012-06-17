@@ -1,11 +1,12 @@
 Features
 ========
 
-* [Multiple Debug Sessions][Multiple Debug Sessions]
-* [Attaching to an existing debugger session in a comint-shell][Attaching to an existing debugger session in a comint-shell]
+* [Multiple Debug Sessions](#multiple-debug)
+* [Attaching to an existing debugger session in a comint-shell](#debug-attach)
 
 Here I'll list things that are not found in the "Grand Unified Debugger" which comes with emacs
 
+<a name="multiple-debug"/>
 Multiple Debug Sessions
 -----------------------
 
@@ -14,6 +15,7 @@ GUD uses global variables to store last position seen in a debugger. As a result
 Instead, we store debugger state inside the process buffer associated with the debugger. As a result, you can have several debugger sessions and various 
 
 
+<a name="debug-attach"/>
 Attaching to an existing debugger session in a comint-shell
 -----------------------------------------------------------
 
