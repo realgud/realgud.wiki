@@ -4,4 +4,5 @@ Welcome to the emacs-dbgr wiki!
 * [[Features]]
 * [[How to Use]]
 * [[Presentations]]
+* [[How to add a new a debugger]]
 * [[Miscellaneous comments regarding this code]]
