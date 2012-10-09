@@ -34,7 +34,7 @@ If there are several debuggers for a programming language you might want to spli
 
 In the example above, for the new debugger I was using *ghci* and copying from the *trepan* debugger. So let's continue with that.
 
-[Change all occurances](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside emacs of course). 
+In the files just copied, [Change all occurances](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside GNU Emacs of course). 
 
 Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should seach for occurances of "Ruby" (or "ruby" and change that code accordingly.
 
