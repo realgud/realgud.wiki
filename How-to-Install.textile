@@ -16,11 +16,7 @@ If you are feeling lucky, you can try running the install script from the github
 
 This installs the sources into the default shared emacs libraries as determined by autoconf's __configure__ script. As such you may need root or sudo permission to put files there. 
 
-You can influence the configure script by passing additional options at the end. For example to install in __/home/rocky/.emacs.d__ try:
-
-```console
-    $ bash < <( curl https://raw.github.com/rocky/emacs-dbgr/master/install-from-git.sh --prefix=/home/rocky/.emacs.d )
-```
+If you want to change add options to __configure__ such as changing where to install the emacs code, see the full instructions below.
 
 h2. The full instructions...
 
