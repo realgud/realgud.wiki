@@ -2,7 +2,7 @@ h1. How to build and install emacs-dbgr
 
 h2. Prerequisites
 
- * Emacs, of course. Version 23 or newer
+ * Emacs, of course. Version 23 or newer. (I prefer Emacs 24)
  * _autoconf_ and _autoreconf_ to build the configure script. Usually _autoreconf_ comes with an "autoconf" package
  * GNU Make -- or, even better, "remake":http://bashdb.sf.net/remake
   
@@ -12,6 +12,14 @@ If you are feeling lucky, you can try running the install script from the github
 
 ```console
     $ bash < <( curl https://raw.github.com/rocky/emacs-dbgr/master/install-from-git.sh )
+```
+
+This installs the sources into the default shared emacs libraries as determined by autoconf's __configure__ script. As such you may need root or sudo permission to put files there. 
+
+You can influence the configure script by passing additional options at the end. For example to install in __/home/rocky/.emacs.d__ try:
+
+```console
+    $ bash < <( curl https://raw.github.com/rocky/emacs-dbgr/master/install-from-git.sh --prefix=/home/rocky/.emacs.d )
 ```
 
 h2. The full instructions...
@@ -31,5 +39,7 @@ bc. for pkg in emacs-{test-simple,load-relative,loc-changes,dbgr} ; do
          sh ./autogen.sh && ./configure && make && make check && sudo make install
      )
    done
+
+As with the one-step approach above __./configure__ will install into the shared emacs libary, and that may require special permission such as being root or having sudo permission. To change this, you can supply the __--prefix__ option to configure. See __configure --help__ for help on how to influence the __configure__ script.
 
 If you want all to have all dependent modules put under a single github repository using git submodules see "Andrea Crotti's fork":http://github.com/AndreaCrotti/emacs-dbgr/network . If you do this, you will have to some make small adjustments to the shell code above.
