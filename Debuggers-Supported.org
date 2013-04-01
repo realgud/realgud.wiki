@@ -1,0 +1,17 @@
+Debuggers we currently support are:
+
+| *Name*                                         | *Invocation*      | *What* |
+|[[http://bashdb.sf.net][bashdb]]                | bashdb            | /bash/ |
+|[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]  | trepan.pl | trepanning debugger for Perl5 |
+|gdb                                             | realgud-gdb       | /gdb/  |
+|[[https://github.com/rocky/kshdb/wiki][kshdb]]  | kshdb             | Korn Shell 93 |
+|perldb (Perl)                                   | perldb            | stock Perl5 debugger |
+|pdb                                             | pdb               | Stock C Python debugger |
+|[[http://bashdb.sourceforge.net/pydb/][pydb]]   | pydb              | slighly enhanced /pdb/ for Python 2.x |
+|[[http://code.google.com/p/pydbgr/][pydbgr]]    | pydbgr            | trepanning debugger for Python 2.x |
+|[[https://github.com/rocky/rb-trepanning/wiki][trepanning]]| trepan | trepanning debugger for a patched Ruby 1.9 |
+|[[https://github.com/rocky/rb8-trepanning/wiki][rb8-trepanning]]|trepan8| MRI Ruby 1.8 and an unpatched YARV 1.9)|
+|[[https://github.com/rocky/rbx-trepanning/wiki][rbx-trepanning]]|trepanx|trepanning debugger for Rubinius Ruby|
+|[[http://bashdb.sf.net/remake][remake]]         | remake            | GNU Make |
+|[[http://bashdb.sf.net/ruby-debug][ruby-debug]] | rdebug            | Ruby |
+|[[https://github.com/rocky/zshdb/wiki][zshdb]]  | zshdb             | Zsh  |
