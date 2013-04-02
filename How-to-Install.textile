@@ -1,7 +1,9 @@
 h1. How to build and install emacs-dbgr
 
 
-h2. From Melpa
+h2. From "MELPA":melpa.milkbox.net/
+
+Install "MELPA":http://melpa.milkbox.net/#installing
 
 bq.    M-x package-list-install
     select realgud
