@@ -1,5 +1,12 @@
 h1. How to build and install emacs-dbgr
 
+
+h2. From Melpa
+
+bq.    M-x package-list-install
+    select realgud
+
+
 h2. Prerequisites
 
  * Emacs, of course. Version 23 or newer. (I prefer Emacs 24)
