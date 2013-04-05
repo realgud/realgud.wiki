@@ -23,7 +23,7 @@ If you are feeling lucky, you can try running the install script from the github
     $ bash < <( curl https://raw.github.com/rocky/emacs-dbgr/master/install-from-git.sh )
 ```
 
-This installs the sources into the default shared emacs libraries as determined by autoconf's __configure__ script. As such you may need root or sudo permission to put files there. 
+This installs the sources into the default shared emacs libraries as determined by autoconf's __configure__ script. As such you may need root or sudo permission to put files there. See [[Install-shell-script]] for more information about the *install-from-git.sh* script
 
 If you want to change add options to __configure__ such as changing where to install the emacs code, see the full instructions below.
 
