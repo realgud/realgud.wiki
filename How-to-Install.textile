@@ -48,5 +48,3 @@ bc. for pkg in emacs-{test-simple,load-relative,loc-changes,dbgr} ; do
    done
 
 As with the one-step approach above __./configure__ will install into the shared emacs libary, and that may require special permission such as being root or having sudo permission. To change this, you can supply the __--prefix__ option to configure. See __configure --help__ for help on how to influence the __configure__ script.
-
-If you want all to have all dependent modules put under a single github repository using git submodules see "Andrea Crotti's fork":http://github.com/AndreaCrotti/emacs-dbgr/network . If you do this, you will have to some make small adjustments to the shell code above.
