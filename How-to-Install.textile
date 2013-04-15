@@ -5,8 +5,8 @@ h2. From "MELPA":melpa.milkbox.net/
 
 Install "MELPA":http://melpa.milkbox.net/#installing
 
-bq.    M-x package-list-install
-    select realgud
+bq.    M-x package-refresh
+    M-x package-install realgud
 
 
 h2. Prerequisites
