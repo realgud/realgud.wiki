@@ -1,4 +1,4 @@
-Welcome to the realgud wiki!
+Welcome to the GNU Emacs realgud wiki!
 
 * [[How to Install]]
 * [[Features]]
