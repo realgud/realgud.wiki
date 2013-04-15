@@ -1,4 +1,4 @@
-Welcome to the emacs-dbgr wiki!
+Welcome to the realgud wiki!
 
 * [[How to Install]]
 * [[Features]]
