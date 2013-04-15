@@ -1,4 +1,4 @@
-h1. How to build and install emacs-dbgr
+h1. How to build and install realgud
 
 
 h2. From "MELPA":melpa.milkbox.net/
