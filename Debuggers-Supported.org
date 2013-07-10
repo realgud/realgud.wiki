@@ -4,7 +4,7 @@ Debuggers we currently support are:
 |[[http://bashdb.sf.net][bashdb]]                | bashdb            | /bash/ |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]  | trepan.pl | trepanning debugger for Perl5 |
 |gdb                                             | realgud-gdb       | /gdb/  |
-|gub                                             | gubb              | Go SSA interpreter debugger |
+|[[https://github.com/rocky/ssa-interp/wiki][gub]]| gub              | Go SSA interpreter debugger |
 |[[https://github.com/rocky/kshdb/wiki][kshdb]]  | kshdb             | Korn Shell 93 |
 |perldb (Perl)                                   | perldb            | stock Perl5 debugger |
 |pdb                                             | pdb               | Stock C Python debugger |
