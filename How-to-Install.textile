@@ -37,14 +37,25 @@ In particular:
  * "emacs-load-relative":http://github.com/rocky/emacs-load-relative for internal program linking
  * "emacs-loc-changes":http://github.com/rocky/emacs-loc-changes for tracking line locations in a buffer
 
-Installing each is the same process:
+Installing each is the same process. The following script will clone (or update if already existing locally) each repository and attempt to build and install the package to the default __target__ location:
 
-bc. for pkg in emacs-{test-simple,load-relative,loc-changes,dbgr} ; do 
-     echo Trying to install ${pkg}...
-     git clone http://github.com/rocky/${pkg}.git
-     (cd $pkg && \
-         sh ./autogen.sh && ./configure && make && make check && sudo make install
-     )
-   done
+bc.   target=/usr/local
+  packages=(emacs-{test-simple,load-relative,loc-changes,dbgr})
+  for pkg in "${packages[@]}"; do
+    if [ ! -d $pkg ]; then
+      echo "installing '${pkg}'.."
+      git clone http://github.com/rocky/${pkg}.git && cd $pkg
+    else
+      echo "updating '${pkg}'.."
+      cd $pkg && git pull
+    fi
+    [ $? != 0 ] && echo "error: git issues!" && exit 1
+    sh ./autogen.sh
+    [ $? != 0 ] && echo "error: configure issues!" && exit 1
+    ./configure --prefix=$target 
+    make && make check && make install
+    [ $? != 0 ] && echo "error: make issues" && exit 1
+    cd - >/dev/null
+  done
 
 As with the one-step approach above __./configure__ will install into the shared emacs libary, and that may require special permission such as being root or having sudo permission. To change this, you can supply the __--prefix__ option to configure. See __configure --help__ for help on how to influence the __configure__ script.
