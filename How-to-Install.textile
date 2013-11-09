@@ -39,7 +39,8 @@ In particular:
 
 Installing each is the same process. The following script will clone (or update if already existing locally) each repository and attempt to build and install the package to the default __target__ location:
 
-bc.   target=/usr/local
+bc.   #!/bin/bash
+  target=/usr/local
   packages=(emacs-{test-simple,load-relative,loc-changes,dbgr})
   for pkg in "${packages[@]}"; do
     if [ ! -d $pkg ]; then
