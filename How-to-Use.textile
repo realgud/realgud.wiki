@@ -5,32 +5,32 @@ h2. Loading and Unloading
 To load the package:
 
 ```console
-  M-x load-library dbgr
+  M-x load-library realgud
 ```
 
 To unload the package
 ```console
-  M-x dbgr-unload-features
+  M-x realgud-unload-features
 ```
 
 h2. Debuggers available
 
 Top-level debuggers
 
- *  Ruby 1.9 trepanning debugger: @M-x dbgr-trepan@
- *  Rubinius trepanning debugger: @M-x dbgr-trepanx@
+ *  Ruby 1.9 trepanning debugger: @M-x realgud-trepan@
+ *  Rubinius trepanning debugger: @M-x realgud-trepanx@
  *  Bash debugger: @M-x dbr-bashdb@
- *  Z-shell debugger: @M-x dbgr-zshdb@
- *  Korn Shell debugger: @M-x dbgr-kshdb@
+ *  Z-shell debugger: @M-x realgud-zshdb@
+ *  Korn Shell debugger: @M-x realgud-kshdb@
  *  Stock Python debugger: @M-x pdb@
- *  Stock Perl debugger: @M-x dbgr-perl@
- *  Trepan Perl debugger: @M-x dbgr-trepanpl@
- *  Ruby-debug debugger: @M-x dbgr-rdebug@
+ *  Stock Perl debugger: @M-x realgud-perl@
+ *  Trepan Perl debugger: @M-x realgud-trepanpl@
+ *  Ruby-debug debugger: @M-x realgud-rdebug@
  *  GNU Make debugger: @M-x dbg-remake@
- *  Python pydbgr debugger: @M-x dbgr-pydbgr@
- *  GDB: @M-x dbgr-gdb@
+ *  Python pydbgr debugger: @M-x realgud-pydbgr@
+ *  GDB: @M-x realgud-gdb@
 
-Except for _gdb_, there are function aliases to the names without @dbgr-@. For example:
+Except for _gdb_, there are function aliases to the names without @realgud-@. For example:
 
 ```console
    M-x trepan
@@ -42,7 +42,7 @@ You can also attach a debugger tracking mode to an existing comint shell.  Insid
    M-x dbg-track-mode
 ```
 
-You will be asked for the name of a buffer. Use one of the names above without @dbgr-@. For example,
+You will be asked for the name of a buffer. Use one of the names above without @realgud-@. For example,
 _trepan_. 
 
 For gdb, in order to track source automatically, inside gdb issue:
@@ -74,5 +74,5 @@ h2. Backtrace buffer
 Recently I've been working on a backtrace buffer. To get that set up, issue from a debugger command window
 
 ```console
-   M-x dbgr-backtrace-init
+   M-x realgud-backtrace-init
 ```
