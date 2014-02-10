@@ -26,20 +26,22 @@ And, of course, to reload do an unload followed by a load.
 
 Top-level debuggers
 
- *  Ruby 1.9 trepanning debugger: @M-x realgud-trepan@
- *  Rubinius trepanning debugger: @M-x realgud-trepanx@
- *  Bash debugger: @M-x dbr-bashdb@
- *  Z-shell debugger: @M-x realgud-zshdb@
- *  Korn Shell debugger: @M-x realgud-kshdb@
- *  Stock Python debugger: @M-x pdb@
- *  Stock Perl debugger: @M-x realgud-perl@
- *  Trepan Perl debugger: @M-x realgud-trepanpl@
- *  Ruby-debug debugger: @M-x realgud-rdebug@
- *  GNU Make debugger: @M-x dbg-remake@
- *  Python pydbgr debugger: @M-x realgud-pydbgr@
- *  GDB: @M-x realgud-gdb@
+Debugger                     | Emacs invocation
+---------------------------- | -----------------------
+Ruby 1.9 trepanning debugger |  M-x realgud-trepan
+Rubinius trepanning debugger |  M-x realgud-trepanx
+Bash debugger                |  M-x dbr-bashdb
+Z-shell debugger             |  M-x realgud-zshdb
+Korn Shell debugger          |  M-x realgud-kshdb
+Stock Python debugger        |  M-x pdb
+Stock Perl debugger          |  M-x realgud-perl
+Trepan Perl debugger         |  M-x realgud-trepanpl
+Ruby-debug debugger          |  M-x realgud-rdebug
+GNU Make debugger            |  M-x dbg-remake
+Python pydbgr debugger       |  M-x realgud-pydbgr
+GDB                          |  M-x realgud-gdb
 
-Except for _gdb_, there are function aliases to the names without @realgud-@. For example:
+Except for _gdb_, there are function aliases to the names without `realgud-1. For example:
 
     M-x trepan
 
@@ -47,7 +49,7 @@ You can also attach a debugger tracking mode to an existing comint shell.  Insid
 
     M-x dbg-track-mode
 
-You will be asked for the name of a buffer. Use one of the names above without @realgud-@. For example,
+You will be asked for the name of a buffer. Use one of the names above without `realgud-`. For example,
 _trepan_.
 
 For gdb, in order to track source automatically, inside gdb issue:
@@ -64,7 +66,7 @@ The debugger saves marks in a history ring at the places in source buffers that 
 
 There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step through.
 
-The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use @<Ctrl-insert>@.
+The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
 
 
 <a name="editor-marks">
