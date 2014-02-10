@@ -41,7 +41,7 @@ GNU Make debugger            |  M-x dbg-remake
 Python pydbgr debugger       |  M-x realgud-pydbgr
 GDB                          |  M-x realgud-gdb
 
-Except for _gdb_, there are function aliases to the names without `realgud-1. For example:
+Except for _gdb_, there are function aliases to the names without `realgud-`. For example:
 
     M-x trepan
 
