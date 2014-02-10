@@ -23,27 +23,15 @@ And, of course, to reload do an unload followed by a load.
 
 <a name="supported-debuggers">
 ## Supported Debuggers ##
-
-Top-level debuggers
-
-Debugger                     | Emacs invocation
----------------------------- | -----------------------
-Ruby 1.9 trepanning debugger |  M-x realgud-trepan
-Rubinius trepanning debugger |  M-x realgud-trepanx
-Bash debugger                |  M-x dbr-bashdb
-Z-shell debugger             |  M-x realgud-zshdb
-Korn Shell debugger          |  M-x realgud-kshdb
-Stock Python debugger        |  M-x pdb
-Stock Perl debugger          |  M-x realgud-perl
-Trepan Perl debugger         |  M-x realgud-trepanpl
-Ruby-debug debugger          |  M-x realgud-rdebug
-GNU Make debugger            |  M-x dbg-remake
-Python pydbgr debugger       |  M-x realgud-pydbgr
-GDB                          |  M-x realgud-gdb
+Ses [[Debuggers Supported]] for a list of debuggers that are supported.
 
 Except for _gdb_, there are function aliases to the names without `realgud-`. For example:
 
     M-x trepan
+
+is the same as 
+
+    M-x realgud-trepan
 
 You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
 
