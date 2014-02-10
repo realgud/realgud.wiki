@@ -1,6 +1,3 @@
-Features
-========
-
 Here I'll list things that are not found in the "Grand Unified Debugger" which comes with emacs
 
 * [Multiple Debug Sessions](#multiple-debug)
