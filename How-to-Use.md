@@ -5,7 +5,7 @@
 * [Editor marks in source buffer](editor-marks)
 * [Backtrace buffer](backtrace-buffer)
 
-<a name="loading-unloading/>
+<a name="loading-unloading"/>
 ## Loading and Unloading ##
 
 To load the package:
@@ -29,7 +29,7 @@ Except for _gdb_, there are function aliases to the names without `realgud-`. Fo
 
     M-x trepan
 
-is the same as 
+is the same as
 
     M-x realgud-trepan
 
