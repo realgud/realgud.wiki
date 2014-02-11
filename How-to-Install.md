@@ -16,7 +16,7 @@ Install [MELPA](http://melpa.milkbox.net/#installing).
 <a name="from-source"/>
 ## From Source Code ##
 
-<a name="prereqs/>
+<a name="prereqs"/>
 ### Prerequisites ###
 
 * Emacs, of course. Version 23 or newer. (I prefer Emacs 24). If you are using Emacs 23 or an early Emacs 24, make sure to have
