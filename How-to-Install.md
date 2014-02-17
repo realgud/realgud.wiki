@@ -1,4 +1,5 @@
 * [From MELPA](#from-melpa)
+* [From el-get](#from-el-get)
 * [From Source Code](#from-source)
   * [Prerequisites](#prereqs)
   * [The easy way via github](#easy-via-github)
@@ -6,12 +7,19 @@
 
 
 <a name="from-melpa"/>
-## From [MELPA](melpa.milkbox.net)/ ##
+## From [MELPA](melpa.milkbox.net) ##
 
 Install [MELPA](http://melpa.milkbox.net/#installing).
 
     M-x package-refresh
     M-x package-install realgud
+
+<a name="from-el-get"/>
+## From [el-get](http://www.emacswiki.org/emacs/el-get) ##
+
+Install [el-get](https://github.com/dimitri/el-get).
+
+    M-x el-get-install realgud
 
 <a name="from-source"/>
 ## From Source Code ##
