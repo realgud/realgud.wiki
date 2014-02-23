@@ -1,6 +1,6 @@
 To invoke `M-x realgud-gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*. 
 
-Also, you will need to issue the *gdb* command `set annotate 1` so that enough information is printed so that realgud can track positions.
+The *gdb* command `set annotate 1` has to be issued so that enough information is printed so that *realgud* can track positions. When this happens automatically you will see an extra `(gdb)` prompt. 
 
 After this you'll start to see slightly funny additional output in the command buffer such as this: 
 
