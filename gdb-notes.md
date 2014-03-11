@@ -1,8 +1,21 @@
 To invoke `M-x realgud-gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*. 
 
-The *gdb* command `set annotate 1` has to be issued so that enough information is printed so that *realgud* can track positions. When this happens automatically you will see an extra `(gdb)` prompt. 
+The *gdb* command `set annotate 1` has to be issued so that enough information is printed so that *realgud* can track positions. 
 
-After this you'll start to see slightly funny additional output in the command buffer such as this: 
+```
+(gdb) help set annotate
+Set annotation_level.
+0 == normal;     1 == fullname (for use when running under emacs)
+2 == output annotated suitably for use by programs that control GDB.
+```
+
+This command is supposed to happen automatically. And when it does, you will see an extra `(gdb)` prompt:
+
+```
+(gdb) (gdb)
+```
+
+After this, you'll start to see slightly funny additional output in the command buffer such as this: 
 
 ```
 Z^Z/home/janne/dev/gdb/test.cpp:14:125:beg:0x400501
@@ -10,4 +23,4 @@ Z^Z/home/janne/dev/gdb/test.cpp:14:125:beg:0x400501
 ^Z^Z/home/janne/dev/gdb/test.cpp:13:88:beg:0x400518
 ```
 
-That extra information has to be there to tell the debugger where you are.
+There is also the *gdb* command `show annotate` to see the what the current annotation value is.
