@@ -2,6 +2,28 @@ Here are the steps to add a new debugger. Although I won't take the lead adding 
 
 Here are the steps to add a new debugger.
 
+## Do I have the prerequisites? ##
+
+If you are expecting realgud to track source location when the debugger is paused for input, you need to know:
+
+1. when the program is stopped for input
+1. the location the program is in when it is stopped for input
+
+*realgud* uses regular expressions to parse output strings to pick out information that is needed to show where you are. The regular expressions are all stored in a file called *init.el* under the debugger directory. For *bashdb*, the directory under the main *realgud* directory is `realgud/debugger/bashdb/init.el`.
+
+Again we will continue to use *bashdb* as an example debugger. When that debugger is stopped for input, a prompts which starts on a new line might look similar to one of the lines below:
+```
+bashdb<(1)>
+bashdb<10>
+bashdb<<2>>
+```
+
+Somewhere before that prompt, you should see a like that describes where the program is stopped. That usually includes a file name and a line number. There might also be a column number. I supposed a byte offset from the beginning of the file will do as well. Again, for *bashdb* this might take the form of something like:
+
+```
+(/etc/init.d/apparmor:35):
+```
+
 ## Fork code ##
 
 If you have a github account, there is a [button for forking the code](https://github.com/rocky/emacs-dbgr/fork_select). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/rocky/emacs-dbgr.git`.
@@ -42,13 +64,22 @@ Since we are coping from a Ruby debugger and your debugger might not be for the 
 
 ### Special customization to pay attention to
 
-The file `init.el` has regular expressions that are specific to debugger output. When a comint process sees one of these strings some action may trigger such as to show that source in another window. So by far this is the most important file to pay attention to. There is a special section for init.el below
+The file `init.el` has regular expressions that are specific to debugger output. When a comint process sees one of these strings some action may trigger such as to show that source in another window. So by far this is the most important file to pay attention to. There is a special section for file *init.el* below.
 
 In `core.el` there is a `-parse-cmd-args` function that is used to bulid a command line to invoke the debugger. What's tricky here is that we have to separate options that might be for the debugger from those that might be for the program. And we need to pick out the script name.
 
 ### Customizing file `init.el`
 
-Most of `init.el` are regular expressions for matching output. The way I test a new debugger against this regular expression is by writing a test program for the regular expressions. This is done in directory `tests`. For debugger *ghci* copying again from an existing test for *trepan*:
+Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *bashdb*, the variable name is *realgud-bashdb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
+
+Although one can start with a minimal number of definitions and add more, the two most critical are:
+
+* loc &mdash;- a regular expression that describes a location where the debugger is stopped
+* prompt &mdash; regular expression that describes a command prompt
+
+See the comments in an existing `init.el` file for more keys and what they control.
+
+The way I test a new debugger against each regular expression is by writing a test program for the regular expressions. This is done in directory `tests`. For debugger *ghci* copying again from an existing test for *trepan*:
 
    $ cd emacs-dbgr/test
    $ cp test-regexp-trepan.el test-regexp-ghci.el
