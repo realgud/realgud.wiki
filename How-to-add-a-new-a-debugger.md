@@ -84,7 +84,7 @@ The way I test a new debugger against each regular expression is by writing a te
    $ cd emacs-dbgr/test
    $ cp test-regexp-trepan.el test-regexp-ghci.el
 
-And as before change occurances of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside the *\*scratch\** buffer to set up variables and test regular expressions.
+And as before change occurances of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside Emacs's `**scratch**` buffer to set up variables and test regular expressions.
 
 ## Add new debugger to the existing list
 
