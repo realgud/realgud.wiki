@@ -34,7 +34,7 @@ See install instructions to see that it works. You don't actually have to instal
 
 But `emacs-dbgr` does not have to be installed per se. I generally run the code directly from the development directory.
 
-## Add new directory for your debugger can copy files into that
+## Add new directory for your debugger and copy files into that
 
 Add a directory under `emacs-dbgr/realgud/debugger`. For concreteness I'll use the Haskell debugger *ghci*.
 
