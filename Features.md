@@ -2,7 +2,8 @@ Here I'll list things that are not found in the "Grand Unified Debugger" which c
 
 * [Multiple Debug Sessions](#multiple-debug)
 * [Attaching to an existing debugger session in a comint-shell](#debug-attach)
-* [Seeing where you previously stopped and moving back](#history-ring) 
+* [Switching between debuggers in a command shell, e.g. gdb and ruby](#debugger-switch)
+* [Seeing where you previously stopped and moving back](#history-ring)
 * [Single keystroke debugger commands inside the source code](#shortkey-mode)
 * [More Debuggers Available](#more-debuggers)
 * [Facility to add more debuggers](#debugger-facility)
@@ -12,7 +13,7 @@ Multiple Debug Sessions
 -----------------------
 
 GUD uses global variables to store last position seen in a debugger. Some key bindings are also globally assigned to a particular kind of debugger.
-As a result, you can have only one debug session going at a time. Perhaps some don't find this a limitation. But then, those are probably the people who aren't bothered by having to edit only one file at a time such as you have to do in vim. 
+As a result, you can have only one debug session going at a time. Perhaps some don't find this a limitation. But then, those are probably the people who aren't bothered by having to edit only one file at a time such as you have to do in vim.
 
 Instead, we store debugger state inside the process buffer associated with the debugger. As a result, you can have several debugger sessions each using its talking to different kinds of debuggers. Key binds are buffer specific.
 
@@ -32,15 +33,23 @@ Sometimes inside a shell you may start or attach a debugger. For example inside 
 
     (/etc/profile:4):
     4:	if [ "$PS1" ]; then
-    bashdb<1> 
+    bashdb<1>
 
-At this point you may want to turn on tracking what's going on with emacs buffers so you can see track changes source code as code progresses. Simply run `M-x dbg-track-mode`. The first time you will be prompted for a name of a debugger. If you want to change the debugger later, use `M-x dbgr-track-set-debugger`. If you want to temporarily disable tracking debugging use `M-x dbgr-track-mode-disable`.
+At this point you may want to turn on tracking what's going on with emacs buffers so you can see track changes source code as code progresses. Simply run `M-x realgud-track-mode`. The first time you will be prompted for a name of a debugger. If you want to change the debugger later, use `M-x dbgr-track-set-debugger`. If you want to temporarily disable tracking debugging use `M-x dbgr-track-mode-disable`.
+
+<a name="debugger-switch"/>
+Switching between debuggers in a command shell, e.g. *gdb* and *ruby-debug*
+-----------------------------------------------------------
+
+Somethimes you may want to switch between debuggers possibly because your program can be debugged in several levels. For example if you are using *ruby-debug* to debug your Ruby program and you need to switch to *gdb* to debug at a lower level, that can be done.
+
+Inside the command buffer sell, you can switch debugger using `M-x realgud-track-set-debugger`. You'll be prompted for a debugger name.
 
 <a name="history-ring"/>
 Seeing where you previously stopped and moving back
 -----------------------------------------------------------
 
-As you step along in the program where you have previously stopped is recorded in a history ring. You can see in faded fringe arrows where you have previously been. Use `M-up` and `M-down` to back and forth to the prior stopping points. 
+As you step along in the program where you have previously stopped is recorded in a history ring. You can see in faded fringe arrows where you have previously been. Use `M-up` and `M-down` to back and forth to the prior stopping points.
 
 <a name="shortkey-mode"/>
 Single keystroke debugger commands inside the source code
@@ -68,7 +77,7 @@ Facility to add more debuggers
 Each debugger lives in its own directory. Adding a new debugger
 largely comes down to adding a new directory some makefile boilerplate
 and customizing some regular expressions that describe debugger
-output. 
+output.
 
 Customizing regular expressions can be tough. However, the existing
 debuggers have test code for the regular expressions. Modifying these
