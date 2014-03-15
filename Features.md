@@ -63,8 +63,10 @@ More Debuggers Available
 ------------------------
 
 There are about 14 debuggers that are currently available in contrast
-to gud's 7 or so. Many of the debuggers we support are more recent
-than those in gud andthus provide the *only* Emacs front-end to those
+to gud's 7 or so. See [[Debuggers-Supported]] for a list. 
+
+Many of the debuggers we support are more recent
+than those in *gud* and thus they are the *only* Emacs front-end to those
 debuggers. Some of gud's debuggers are pretty obscure such as those
 for *sdb*, *xdb* and *jdb*.
 
