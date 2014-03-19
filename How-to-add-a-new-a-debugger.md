@@ -58,6 +58,22 @@ In the example above, for the new debugger I was using *ghci* and copying from t
 
 In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside GNU Emacs of course).
 
+Have *configure.ac* create a *Makefile* for your new debugger directory.
+Here is an example of a diff of old and new lines
+```
+		 realgud/debugger/bashdb/Makefile \
+ +		 realgud/debugger/ghci/Makefile \
+		 realgud/debugger/gdb/Makefile \
+		 realgud/debugger/gub/Makefile \
+```
+
+In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile variable. Here is an example of a diff of old and new lines:
+```
+SUBDIRS = bashdb gdb gub kshdb pdb perldb pydb pydbgr rdebug remake \
+ -	trepan trepan2 trepan3k trepan.pl trepanx trepan8 zshdb
+ +	trepan trepan2 trepan3k trepan.pl trepanx trepan8 zshdb ghci
+```
+
 Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby" and change that code accordingly.
 
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
