@@ -62,10 +62,11 @@ Have *configure.ac* create a *Makefile* for your new debugger directory.
 Here is an example of a diff of old and new lines
 ```
 		 realgud/debugger/bashdb/Makefile \
- +		 realgud/debugger/ghci/Makefile \
 		 realgud/debugger/gdb/Makefile \
+ +		 realgud/debugger/ghci/Makefile \
 		 realgud/debugger/gub/Makefile \
 ```
+(I keep these lines in in alphbetical order). The recreate your configure acript using the *autoconf* command.
 
 In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile variable. Here is an example of a diff of old and new lines:
 ```
