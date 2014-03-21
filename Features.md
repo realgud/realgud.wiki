@@ -63,7 +63,7 @@ More Debuggers Available
 ------------------------
 
 There are about 14 debuggers that are currently available in contrast
-to gud's 7 or so. See [[Debuggers-Supported]] for a list. 
+to gud's 7 or so. See [[Debuggers-Supported]] for a list.
 
 Many of the debuggers we support are more recent
 than those in *gud* and thus they are the *only* Emacs front-end to those
@@ -76,10 +76,9 @@ If there are several debuggers for a given programming-language intrepreter, the
 Facility to add more debuggers
 ------------------------
 
-Each debugger lives in its own directory. Adding a new debugger
-largely comes down to adding a new directory some makefile boilerplate
-and customizing some regular expressions that describe debugger
-output.
+I've tried to modularize and segregate specific debugger code. Each
+debugger lives in its own directory and most of the customization is
+relegated to a few files which are heavily commented. See [[How-to-add-a-new-debugger]] for details.
 
 Customizing regular expressions can be tough. However, the existing
 debuggers have test code for the regular expressions. Modifying these
