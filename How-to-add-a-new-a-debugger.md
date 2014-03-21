@@ -46,7 +46,7 @@ Add these files into git:
 
     $ git add *
 
-Above I copied from *trepan*, but if there is another debugger that is similar to the your new one or use the same programming language, you might want to use that one instead.
+Above I copied from *trepan*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not, but there is another supported debugger for the same programming language, that might also be a good starting point.
 
 ## Separate Programming Language from Debugger? ##
 
