@@ -18,7 +18,7 @@ bashdb<10>
 bashdb<<2>>
 ```
 
-Somewhere before that prompt, you should see a line that describes where the program is stopped. That usually includes a file name and a line number. There might also be a column number. I supposed a byte offset from the beginning of the file will do as well. Again, for *bashdb* this might take the form of something like:
+Somewhere before that prompt, you should see a line that describes where the program is stopped. That usually includes a file name and a line number. There might also be a column number. I supposed a byte offset from the beginning of the file will do as well. For *bashdb*, this might take the form of something like:
 
 ```
 (/etc/init.d/apparmor:35):
