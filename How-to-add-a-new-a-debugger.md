@@ -66,7 +66,7 @@ Here is an example of a diff of old and new lines
  +		 realgud/debugger/ghci/Makefile \
 		 realgud/debugger/gub/Makefile \
 ```
-(I keep these lines in in alphbetical order). The recreate your configure acript using the *autoconf* command.
+(I keep these lines in in alphabetical order). The recreate your configure script using the *autoconf* command.
 
 In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile variable. Here is an example of a diff of old and new lines:
 ```
