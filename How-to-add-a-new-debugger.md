@@ -7,7 +7,7 @@ If you want *realgud* to track source location when the debugger is paused for i
 1. when the program is stopped for input
 1. the location the program is in when it is stopped for input
 
-*realgud* uses regular expressions to parse output strings to pick out information that is needed to show where you are. The regular expressions are all stored in a file called *init.el* under the specific debugger name underneath the *debugger* directory. For example, for the bash debugger called *bashdb*, the directory under the main *realgud* directory is `realgud/debugger/bashdb/init.el`.
+*realgud* uses regular expressions to parse output strings to pick out information. These regular expressions are defined in an intialization file called *init.el*; this is located below a directory with the debugger name. And that directory in turn is located under the directory `realgud/debugger`. For example, for the bash debugger called *bashdb*, the initialization file with the regular expression definitions is `realgud/debugger/bashdb/init.el`.
 
 Continuing to use *bashdb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It might look similar to one of the lines below:
 ```
