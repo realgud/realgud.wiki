@@ -1,6 +1,4 @@
-Here are the steps to add a new debugger. Although I won't take the lead adding debuggers that I don't use, I can help others.
-
-Here are the steps to add a new debugger.
+Here are the steps to add a new debugger. 
 
 ## Do I have the prerequisites? ##
 
