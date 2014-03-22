@@ -2,12 +2,12 @@ Here are the steps to add a new debugger.
 
 ## Do I have the prerequisites? ##
 
-If you are expecting realgud to track source location when the debugger is paused for input, you need to know:
+If you want *realgud* to track source location when the debugger is paused for input, it needs to know:
 
 1. when the program is stopped for input
 1. the location the program is in when it is stopped for input
 
-*realgud* uses regular expressions to parse output strings to pick out information that is needed to show where you are. The regular expressions are all stored in a file called *init.el* under the debugger directory. For *bashdb*, the directory under the main *realgud* directory is `realgud/debugger/bashdb/init.el`.
+*realgud* uses regular expressions to parse output strings to pick out information that is needed to show where you are. The regular expressions are all stored in a file called *init.el* under the specific debugger name underneath theh *debugger* directory. For example, for *bashdb* the directory under the main *realgud* directory is `realgud/debugger/bashdb/init.el`.
 
 Continuing to use *bashdb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It might look similar to one of the lines below:
 ```
