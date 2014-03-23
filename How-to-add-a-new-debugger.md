@@ -48,7 +48,7 @@ See install instructions to see that it works. You don't actually have to instal
 But `emacs-dbgr` does not have to be installed per se. I generally run the code directly from the development directory.
 
 <a name="new-files"/>
-## Add new directory for your debugger and copy files into that
+## Add Debugger Files ##
 
 * Add a directory under `emacs-dbgr/realgud/debugger`.
 * Copy all of the emacs lisp source files (*.el* files) from one of the other debuggers into this directory
