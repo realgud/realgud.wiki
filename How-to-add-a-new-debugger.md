@@ -102,8 +102,10 @@ See the comments in an existing `init.el` file for more keys and what they contr
 
 The way I test a new debugger against each regular expression is by writing a test program for the regular expressions. This is done in directory `tests`. For debugger *ghci* copying again from an existing test for *trepan*:
 
-   $ cd emacs-dbgr/test
-   $ cp test-regexp-trepan.el test-regexp-ghci.el
+    $ OLD_NAME=trepan
+    $ NEW_NAME=ghci
+    $ cd emacs-dbgr/test
+    $ cp test-regexp-${OLD_NAME}.el test-regexp-${NEW_NAME}.el
 
 And as before change occurrences of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside Emacs's `**scratch**` buffer to set up variables and test regular expressions.
 
