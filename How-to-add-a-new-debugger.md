@@ -71,7 +71,7 @@ Here is an example of a diff of old and new lines
  +		 realgud/debugger/ghci/Makefile \
 		 realgud/debugger/gub/Makefile \
 ```
-(I keep these lines in in alphabetical order). The recreate your configure script using the *autoconf* command.
+I keep these lines in in alphabetical order.
 
 In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile variable. Here is an example of a diff of old and new lines:
 ```
@@ -82,6 +82,24 @@ In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile va
 Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly.
 
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
+
+Recreate a configure script using the *autoreconf* command, and then gen a newly-generated Makefile created for your new debugger directory:
+
+```console
+    $ autoreconf -i
+    $ ./configure
+    checking for a BSD-compatible install... /usr/bin/install -c
+    checking whether build environment is sane... yes
+    ...
+    checking for emacs... /usr/local/bin/emacs
+    checking where .elc files should go... /usr/local/share/emacs/site-lisp
+    checking that generated files are newer than configure... done
+    configure: creating ./config.status
+    config.status: creating Makefile
+    config.status: creating realgud/Makefile
+    ...
+    config.status: creating realgud/debugger/ghci/Makefile
+```
 
 ### Special customization to pay attention to
 
