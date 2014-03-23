@@ -4,7 +4,7 @@ Here are the steps to add a new debugger.
 * [Fork code](#fork)
   * [Check Forked Code](#check-fork)
 * [Add Debugger Files](#new-files)
-  * [Separate Code?](#check-lang)
+  * [Separate Language?](#check-lang)
   * [Modify Code](#modify-code)
   * [Special Customizations to Pay Attention To](#customize)
   * [Customize init.el](#init.el)
