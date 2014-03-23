@@ -1,4 +1,4 @@
-Here are the steps to add a new debugger. 
+Here are the steps to add a new debugger.
 
 ## Do I have the prerequisites? ##
 
@@ -34,11 +34,18 @@ But `emacs-dbgr` does not have to be installed per se. I generally run the code 
 
 ## Add new directory for your debugger and copy files into that
 
-Add a directory under `emacs-dbgr/realgud/debugger`. For concreteness I'll use the Haskell debugger *ghci*.
+* Add a directory under `emacs-dbgr/realgud/debugger`.
+* Copy all of the emacs lisp source files (*.el* files) from one of the other debuggers into this directory
+* One of those files has the name of the old debugger in it. Change that to the new debugger name
 
-    $ mkdir emacs-dbgr/realgud/debugger/ghci
-    $ cd emacs-dbgr/realgud/debugger/ghci
+For concreteness below I'll use the Haskell debugger *ghci* compied from Ruby debugger *trepan*:
+
+    $ OLD_NAME=trepan
+    $ NEW_NAME=ghci
+    $ mkdir emacs-dbgr/realgud/debugger/$NEW_NAME
+    $ cd emacs-dbgr/realgud/debugger/$NEW_NAME
     $ cp ../trepan/*.el ../trepan/Makefile.am .
+    $ mv ${OLD_NAME}.el ${NEW_NAME}.el
 
 Add these files into git:
 
@@ -73,7 +80,7 @@ SUBDIRS = bashdb gdb gub kshdb pdb perldb pydb pydbgr rdebug remake \
  +	trepan trepan2 trepan3k trepan.pl trepanx trepan8 zshdb ghci
 ```
 
-Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby" and change that code accordingly.
+Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly.
 
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
 
