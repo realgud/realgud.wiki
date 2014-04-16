@@ -6,7 +6,8 @@ Debuggers we currently support are:
 |gdb                                             | realgud-gdb       | /gdb/ . See also [[gdb-notes]] |
 |[[https://github.com/rocky/ssa-interp/wiki][gub]]| gub              | Go SSA interpreter debugger |
 |[[https://github.com/rocky/kshdb/wiki][kshdb]]  | kshdb             | Korn Shell 93 |
-|perldb (Perl)                                   | perldb            | stock Perl5 debugger |
+|nodejs                                          | nodejs            | Node.js (Javascript) debugger |
+|perldb                                          | perldb            | stock Perl5 debugger |
 |pdb                                             | pdb               | Stock C Python debugger |
 |[[http://bashdb.sourceforge.net/pydb/][pydb]]   | pydb              | slighly enhanced /pdb/ for Python 2.x |
 |[[http://bashdb.sf.net/remake][remake]]         | remake            | GNU Make |
