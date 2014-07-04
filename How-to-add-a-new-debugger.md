@@ -60,7 +60,7 @@ For concreteness below I'll use the Haskell debugger *ghci* compied from Ruby de
     $ NEW_NAME=ghci
     $ mkdir emacs-dbgr/realgud/debugger/$NEW_NAME
     $ cd emacs-dbgr/realgud/debugger/$NEW_NAME
-    $ cp ../trepan/*.el ../trepan/Makefile.am .
+    $ cp ../${OLD_NAME}/*.el ../${OLD_NAME}/Makefile.am .
     $ mv ${OLD_NAME}.el ${NEW_NAME}.el
 
 Add these files into git:
