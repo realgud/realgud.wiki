@@ -88,7 +88,7 @@ In the files just copied, [Change all occurrences](http://stackoverflow.com/ques
 <a name="customize"/>
 ### Special Customizations to Pay Attention To ###
 
-The file `init.el` has regular expressions that are specific to debugger output. When a comint process sees one of these strings some action may trigger such as to show that source in another window. So by far this is the most important file to pay attention to. There is a special section for file *init.el* below.
+The file `init.el` has regular expressions that are specific to debugger output. When a comint process sees one of these strings, some action may trigger. For example, when it sees a source location, it my cause that source to appear in another Emacs window. Therefore, by far this is the most important file to pay attention to. There is a special section for file *init.el* below.
 
 In `core.el` there is a `-parse-cmd-args` function that is used to build a command line to invoke the debugger. What's tricky here is that we have to separate options that might be for the debugger from those that might be for the program. And we need to pick out the script name.
 
@@ -97,7 +97,7 @@ In `core.el` there is a `-parse-cmd-args` function that is used to build a comma
 
 Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *bashdb*, the variable name is *realgud-bashdb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
 
-Although one can start with a minimal number of definitions and add more, the two most critical are:
+One can start with a minimal number of definitions and add more, the two most critical are:
 
 * loc &mdash;- a regular expression that describes a location where the debugger is stopped
 * prompt &mdash; regular expression that describes a command prompt
