@@ -18,7 +18,7 @@ Install [MELPA](http://melpa.milkbox.net/#installing).
 
 ## From [el-get](http://www.emacswiki.org/emacs/el-get) ##
 
-Install [el-get](https://github.com/dimitri/el-get). You may need *autom4te* which may need GNU *m4*, version 1.4. It has been reported that on OSX, an older version of *m4* sometimes is installed.
+Install [el-get](https://github.com/dimitri/el-get). You may need *autom4te* which may need GNU *m4*, version 1.4 or greater. It has been reported that on OSX, an older version of *m4* sometimes is installed.
 
     M-x el-get-install realgud
 
