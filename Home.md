@@ -7,5 +7,6 @@ Welcome to the GNU Emacs realgud wiki!
 * [[Debuggers Supported]]
 * Notes on specific debuggers
   * [[gdb notes]]
+  * [[nodejs Debugger notes]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
