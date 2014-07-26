@@ -25,7 +25,7 @@ Enable `nodejs-track-mode` to follow the debugger in the source buffers.
 Enable `realgud-short-key-mode` to make source buffers read-only and bind keys for debug commands.
 
 ## Setting Breakpoints Directly in the Source Buffer
-In order to set breakpoints with `realgud:nodejs-set-breakpoint` in the source buffer, a command buffer must first associate itself with a source buffer.  Command buffers do not associate themselves with any source buffers initially to address a conceptual problem of potentially having multiple command buffers debugging the same source buffer.  There is also currently no interactive function to associate a command buffer with a source buffer implemented for the nodejs debugger. 
+In order to set breakpoints with `realgud:nodejs-set-breakpoint` in the source buffer, a command buffer must first associate itself with a source buffer.  Command buffers do not associate themselves with any source buffers until you happen to be stopped inside that Javacript source. There is also currently no interactive function to associate a command buffer with a source buffer implemented for the nodejs debugger. 
 
 To associate a command buffer with a source buffer:
 
