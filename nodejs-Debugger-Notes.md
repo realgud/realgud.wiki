@@ -1,3 +1,8 @@
+* [Getting Started](#getting-started)
+* [Debugging with nodejs](#nodejs)
+  * [Setting Breakpoints Directly in the Source Buffer](#nodejs-brkpts)
+
+<a name="getting-started"/>
 # Getting Started
 Please refer to the [Node.js Debugger Manual & Documentation](http://nodejs.org/api/debugger.html) for more information about the built-in client debugger.
 
@@ -15,6 +20,7 @@ debug>
 
 You are now ready to debug.
 
+<a name="nodejs"/>
 # Debugging with nodejs
 A buffer containing your Node.js source code will henceforth be known as a **source buffer**.
 
@@ -24,6 +30,7 @@ Enable `nodejs-track-mode` to follow the debugger in the source buffers.
 
 Enable `realgud-short-key-mode` to make source buffers read-only and bind keys for debug commands.
 
+<a name="nodejs-brkpts"/>
 ## Setting Breakpoints Directly in the Source Buffer
 In order to set breakpoints with `realgud:nodejs-set-breakpoint` in the source buffer, a command buffer must first associate itself with a source buffer.  Command buffers do not associate themselves with any source buffers until you happen to be stopped inside that Javacript source (and output is displayed which shows where in the source code you are). There is also currently no interactive function to associate a command buffer with a source buffer implemented for the nodejs debugger. 
 
