@@ -18,3 +18,5 @@ Debuggers we currently support are:
 |[[http://code.google.com/p/pydbgr/][pydbgr]]    | pydbgr            | trepanning debugger for Python 2.x |
 |[[https://code.google.com/p/python3-trepan][trepan3k]]|trepan3k|trepanning debugger python 3.x|
 |[[https://github.com/rocky/zshdb/wiki][zshdb]]  | zshdb             | Zsh  |
+
+Don't see your favorite debugger listed above? See [[How to add a new debugger]].
