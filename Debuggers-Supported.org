@@ -19,6 +19,6 @@ Debuggers we currently support are:
 |[[https://code.google.com/p/python3-trepan][trepan3k]]|realgud:trepan3k|trepanning debugger python 3.x|
 |[[https://github.com/rocky/zshdb/wiki][zshdb]]  | realgud:zshdb             | Zsh  |
 
-/Note: there are aliases on invocations to the names without the "realgud:" prefix where this won't conflict with another name. For example, you can use "trepan.pl" instead of "realgud:trepan.pl". However for gdb, you must use "realgud:gdb" as there is already another Emacs command of that same name./
+/Note: there are aliases on invocations to the names without the "realgud:" prefix where this won't conflict with another name. For example, you can use "trepan.pl" instead of "realgud:trepan.pl". However for gdb, you must use "realgud:gdb" as there is already another Emacs command "gdb"./
 
 Don't see your favorite debugger listed above? See [[How to add a new debugger]].
