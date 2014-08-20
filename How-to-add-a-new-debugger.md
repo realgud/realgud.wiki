@@ -38,7 +38,7 @@ Somewhere before that prompt, you should see a line that describes where the pro
 <a name="fork"/>
 ## Fork code ##
 
-If you have a github account, there is a [button for forking the code](https://github.com/rocky/emacs-dbgr/fork_select). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/rocky/emacs-dbgr.git`.
+If you have a github account, there is a [button for forking the code](https://github.com/rocky/emacs-dbgr/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/rocky/emacs-dbgr.git`.
 
 <a name="check-fork"/>
 ### Make sure forked code works ###
