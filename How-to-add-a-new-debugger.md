@@ -54,7 +54,7 @@ But `emacs-dbgr` does not have to be installed per se. I generally run the code 
 * Copy all of the emacs lisp source files (*.el* files) from one of the other debuggers into this directory
 * One of those files has the name of the old debugger in it. Change that to the new debugger name
 
-For concreteness below I'll use the Haskell debugger *ghci* compied from Ruby debugger *trepan*:
+For concreteness below I'll use the Haskell debugger *ghci* copied from Ruby debugger *trepan*:
 
     $ OLD_NAME=trepan
     $ NEW_NAME=ghci
