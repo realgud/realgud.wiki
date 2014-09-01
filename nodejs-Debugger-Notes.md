@@ -1,3 +1,5 @@
+##### Table of Contents
+
 * [Getting Started](#getting-started)
 * [Debugging with nodejs](#nodejs)
   * [Setting Breakpoints Directly in the Source Buffer](#nodejs-brkpts)
@@ -32,12 +34,12 @@ Enable `realgud-short-key-mode` to make source buffers read-only and bind keys f
 
 <a name="nodejs-brkpts"/>
 ## Setting Breakpoints Directly in the Source Buffer
-In order to set breakpoints with `realgud:nodejs-set-breakpoint` in the source buffer, a command buffer must first associate itself with a source buffer.  Command buffers do not associate themselves with any source buffers until you happen to be stopped inside that Javacript source (and output is displayed which shows where in the source code you are). There is also currently no interactive function to associate a command buffer with a source buffer implemented for the nodejs debugger. 
+In order to set breakpoints with `realgud:nodejs-set-breakpoint` in the source buffer, a command buffer must first associate itself with a source buffer.  Command buffers do not associate themselves with any source buffers until you happen to be stopped inside that Javacript source (and output is displayed which shows where in the source code you are). There is also currently no interactive function to associate a command buffer with a source buffer implemented for the nodejs debugger.
 
 To associate a command buffer with a source buffer:
 
 1. Enable `nodejs-track-mode` in the command buffer.
 2. Set a breakpoint either using a `debugger;` statement or setting a breakpoint in the command buffer.
-3. Trigger the breakpoint. 
+3. Trigger the breakpoint.
 
 Once the breakpoint is triggered, the command buffer arranges to pull up the source buffer and associate itself with that source buffer.  After the association has been made, breakpoints can be set directly in the source buffer with `realgud:nodejs-set-breakpoint`.  The command buffer will continue to make associations with source buffers as you debug and visit new source buffers.

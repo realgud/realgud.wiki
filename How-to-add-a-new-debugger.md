@@ -1,5 +1,7 @@
 Here are the steps to add a new debugger.
 
+##### Table of Contents
+
 * [Prerequisites](#prereqs)
 * [Fork code](#fork)
   * [Check Forked Code](#check-fork)
@@ -162,5 +164,3 @@ comment in that file to include the new debugger.
 
 After everything works, if you have a github account please send back merge request. Melpa packaging may need adjusting for the new files. See
 melpa/recipes/realgud . Finally the wiki entry [[Debuggers Supported]] will need updating for the new debugger.
-
-
