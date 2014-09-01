@@ -17,11 +17,13 @@ Install [MELPA](http://melpa.milkbox.net/#installing).
     M-x package-install realgud
 
 <a name="from-el-get"/>
+
 ## From [el-get](http://www.emacswiki.org/emacs/el-get) ##
 
-Install [el-get](https://github.com/dimitri/el-get).
+Install [el-get](https://github.com/dimitri/el-get). You may need *autom4te* which may need GNU *m4*, version 1.4 or greater. It has been reported that on OSX, an older version of *m4* sometimes is installed.
 
     M-x el-get-install realgud
+
 
 <a name="from-source"/>
 ## From Source Code ##
@@ -57,6 +59,7 @@ In particular:
 * [emacs-test-simple](http://github.com/rocky/emacs-test-simple) for unit testing.
 * [emacs-load-relative](http://github.com/rocky/emacs-load-relative) for internal program linking
 * [emacs-loc-changes](http://github.com/rocky/emacs-loc-changes) for tracking line locations in a buffer
+* list-utils
 
 Installing each is the same process. The following script will clone (or update if already existing locally) each repository and attempt to build and install the package to the default __target__ location:
 
