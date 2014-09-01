@@ -1,3 +1,5 @@
+##### Table of Contents
+
 * [From MELPA](#from-melpa)
 * [From el-get](#from-el-get)
 * [From Source Code](#from-source)

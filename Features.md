@@ -1,5 +1,7 @@
 Here I'll list things that are not found in the "Grand Unified Debugger" which comes with emacs
 
+##### Table of Contents
+
 * [Multiple Debug Sessions](#multiple-debug)
 * [Attaching to an existing debugger session in a comint-shell](#debug-attach)
 * [Switching between debuggers in a command shell, e.g. gdb and ruby](#debugger-switch)
@@ -84,8 +86,3 @@ Customizing regular expressions can be tough. However, the existing
 debuggers have test code for the regular expressions. Modifying these
 tests for other debuggers helps making sure the modifications are what
 you want.
-
-
-
-
-

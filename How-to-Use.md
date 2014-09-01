@@ -1,3 +1,5 @@
+##### Table of Contents
+
 * [Loading and Unloading realgud](#loading-unloading)
 * [Supported Debuggers](#supported-debuggers)
 * [History Ring](#history-ring)
