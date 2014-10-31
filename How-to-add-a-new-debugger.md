@@ -12,6 +12,7 @@ Here are the steps to add a new debugger.
   * [Customize init.el](#init.el)
   * [Adjust Build Boilerplate](#automess)
   * [Add Debugger to List of Debuggers](#add-to-list)
+* [Test](#test)
 * [Share back!](#share)
 
 <a name="prereqs"/>
@@ -159,8 +160,19 @@ Recreate a configure script using the *autoreconf* command, and then gen a newly
 Add the new debugger path name to *realgud.el*, and adjust the
 comment in that file to include the new debugger.
 
+<a name="test"/>
+## Test ##
+
+Some may say that this step is out of order and that you should have writing the tests in conjunction with or even *before* you were modifying the code. 
+
+Either way, writing tests can save you time and hassle. And this is just as true in working with GNU Emacs Lisp as it would be in any other programming language. 
+
+Furthermore, that for the most part you can just cut and paste existing testsfor some other debugger.
+
 <a name="share"/>
 ## Share back!  ##
 
-After everything works, if you have a github account please send back merge request. Melpa packaging may need adjusting for the new files. See
+After everything works, if you have a github account please send back merge request. Maybe you'll just have better tests than the existing ones. That's cool too! Still share back.
+
+For a new debugger, Melpa packaging may need adjusting for the new files. See
 melpa/recipes/realgud . Finally the wiki entry [[Debuggers Supported]] will need updating for the new debugger.
