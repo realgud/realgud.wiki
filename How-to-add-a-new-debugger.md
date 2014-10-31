@@ -167,7 +167,7 @@ Some may say that this step is out of order and that you should have writing the
 
 Either way, writing tests can save you time and hassle. And this is just as true in working with GNU Emacs Lisp as it would be in any other programming language. 
 
-Furthermore, that for the most part you can just cut and paste existing testsfor some other debugger.
+Furthermore, that for the most part you can just cut and paste existing tests that I have written for some other debugger.
 
 <a name="share"/>
 ## Share back!  ##
