@@ -101,7 +101,7 @@ Most of `init.el` are regular expressions for matching output. The regular expre
 
 One can start with a minimal number of definitions and add more, the two most critical are:
 
-* loc &mdash;- a regular expression that describes a location where the debugger is stopped
+* loc &mdash; a regular expression that describes a location where the debugger is stopped
 * prompt &mdash; regular expression that describes a command prompt
 
 See the comments in an existing `init.el` file for more keys and what they control.
