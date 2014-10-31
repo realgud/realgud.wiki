@@ -172,7 +172,7 @@ Furthermore, that for the most part you can just cut and paste existing tests th
 <a name="share"/>
 ## Share back!  ##
 
-After everything works, if you have a github account please send back merge request. Maybe you'll just have better tests than the existing ones. That's cool too! Still share back.
+After everything works, if you have a github account please send back merge request. Maybe you'll just have better tests than the existing ones. That's cool too! 
 
 For a new debugger, Melpa packaging may need adjusting for the new files. See
 melpa/recipes/realgud . Finally the wiki entry [[Debuggers Supported]] will need updating for the new debugger.
