@@ -8,6 +8,6 @@ Welcome to the GNU Emacs realgud wiki!
 * Notes on specific debuggers
   * [[gdb notes]]
   * [[jdb notes]]  
-  * [[nodejs Debugger notes]]
+  * [[nodejs notes]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
