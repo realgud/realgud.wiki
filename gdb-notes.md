@@ -1,4 +1,4 @@
-To invoke `M-x realgud-gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*. 
+To invoke `M-x realgud:gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*. 
 
 The *gdb* command `set annotate 1` has to be issued so that enough information is printed so that *realgud* can track positions. 
 
