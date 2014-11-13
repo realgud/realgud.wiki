@@ -1,0 +1,27 @@
+*realgud:jdb* support is experimental. That means it is be flaky and largely untested.
+
+To invoke `M-x realgud:jdb`. Remember `M-x jdb` will invoke the *another* Emacs package, *gud*. 
+
+To get started, you'll need to set a breakpoint and then run the program. And in *jdb* this is done via the `stop in` and `run` commands. Here's an example:
+
+```
+M-x realgud:jdb
+Run jdb (like this): jdb TestMe
+Initializing jdb ...
+> stop in TestMe.main
+Deferring breakpoint TestMe.main.
+It will be set after the class is loaded.
+> run TestMe
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+> 
+VM Started: Set deferred breakpoint TestMe.main
+
+Breakpoint hit: "thread=main", TestMe.main(), line=7 bci=0
+7        TestMe testMe = new TestMe();
+
+main[1]
+```
+
+Classpath-to-filename resolution is handled via *gud*'s  *gud-jdb-find-source* function  which in turn uses variables *gud-jdb-use-classpath*, *gud-jdb-classpath*, and *gud-jdb-sourcepath*.
+
