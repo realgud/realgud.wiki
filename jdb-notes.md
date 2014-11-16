@@ -25,6 +25,7 @@ main[1]
 
 Alternatively, you can attach to an existing session. Here's an example for how to do that.
 
+```
  $ java -cp . -Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=6000 myJavaProgram.jar arg1 arg2
  # in Emacs now:
  M-x realgud:jdb
