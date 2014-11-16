@@ -23,6 +23,21 @@ Breakpoint hit: "thread=main", TestMe.main(), line=7 bci=0
 main[1]
 ```
 
+Alternatively, you can attach to an existing session. Here's an example for how to do that.
+
+ $ java -cp . -Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=6000 myJavaProgram.jar arg1 arg2
+ # in Emacs now:
+ M-x realgud:jdb
+ Run jdb (like this): jdb -attach 6000
+ Set uncaught java.lang.Throwable
+   Set deferred uncaught java.lang.Throwable
+   Initializing jdb ...
+   >
+   VM Started: No frames on the current call stack
+
+   main[1] step
+ ```
+
 Classpath-to-filename resolution is handled via *gud*'s  *gud-jdb-find-source* function  which in turn uses variables *gud-jdb-use-classpath*, *gud-jdb-classpath*, and *gud-jdb-sourcepath*.
 
 
