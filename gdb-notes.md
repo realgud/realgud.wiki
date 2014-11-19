@@ -1,5 +1,17 @@
 To invoke `M-x realgud:gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*. 
 
+Recall that gdb can attach to an existing running process using its `-p` flag. If this is what you want to do, you can supply that as in the invocation string given to *realgud:gdb*. For example
+
+``` 
+   # in a shell
+   $ my-gdb-debuggable-command arg1, arg2 ... 
+
+   # in emacs 
+   M-x realgud:gdb
+   Run gdb (like this): gdb -p <running-process-id>
+```
+   
+
 The *gdb* command `set annotate 1` has to be issued so that enough information is printed so that *realgud* can track positions. 
 
 ```
