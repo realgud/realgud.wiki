@@ -84,7 +84,7 @@ If there are several debuggers for a programming language you might want to spli
 <a name="modify-code"/>
 ### Modify that code ###
 
-In the example above, for the new debugger I was using *ghci* and copying from the *trepan* debugger. So let's continue with that.
+In the example above, the new debugger I was using is *ghci* and I copyied from the *trepan* debugger. So let's continue with that.
 
 In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside GNU Emacs of course).
 
