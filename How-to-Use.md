@@ -7,6 +7,13 @@
 * [Editor marks in source buffer](editor-marks)
 * [Backtrace buffer](backtrace-buffer)
 
+See also the notes for specific buffers:
+
+  * [[gdb notes]]
+  * [[jdb notes]]  
+  * [[nodejs notes]]
+
+
 <a name="loading-unloading"/>
 ## Loading and Unloading ##
 
