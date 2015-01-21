@@ -27,13 +27,13 @@ And, of course, to reload do an unload followed by a load.
 ## Supported Debuggers ##
 Ses [[Debuggers Supported]] for a list of debuggers that are supported.
 
-Except for _gdb_, there are function aliases to the names without `realgud-`. For example:
+Except for _gdb_, there are function aliases to the names without `realgud:`. For example:
 
     M-x trepan
 
 is the same as
 
-    M-x realgud-trepan
+    M-x realgud:trepan
 
 You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
 
