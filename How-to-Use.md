@@ -37,7 +37,7 @@ is the same as
 
 You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
 
-    M-x dbg-track-mode
+    M-x realgud-track-mode
 
 You will be asked for the name of a buffer. Use one of the names above without `realgud-`. For example,
 _trepan_.
