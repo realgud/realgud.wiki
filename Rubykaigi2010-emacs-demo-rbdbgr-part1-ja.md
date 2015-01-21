@@ -7,18 +7,18 @@ Shown [[here|http://wiki.github.com/rocky/emacs-dbgr/how-to-install]] is the lin
 インストールが終わって、ロードするには次のようにします:
 To load the Emacs code after the Emacs package has been installed:
 
-`M-x load-library dbgr`
+`M-x load-library realgud`
 
-この状態で、「dbgr-」で始まる名前のいくつかのコマンドが使えるようになっています。たとえば「dbgr-rdebug」など。一部、「dbgr-」で始まらないものもあります。
-There are now several commands that have been added that all start `dbgr-`, such as `dbgr-rdebug`. There also are a few commands to invoke some of the debuggers which don't start `dbgr-`.
+この状態で、「realgud-」で始まる名前のいくつかのコマンドが使えるようになっています。たとえば「dbgr-rdebug」など。一部、「dbgr-」で始まらないものもあります。
+There are now several commands that have been added that all start `realgud-`, such as `realgud-rdebug`. There also are a few commands to invoke some of the debuggers which don't start `realgud-`.
 
-このデモでは、[[Ruby 1.9 debugger|http://github.com/rocky/rbdbgr]] を使ってみます。私がいま開発中のものです。別のデバッガでも操作は同様です。これを使って Ruby プログラムをデバッグするには、`rbdbgr` を使います。
-For demonstration, I'll use a new [[Ruby 1.9 debugger|http://github.com/rocky/rbdbgr]] that I've been working on. However the operation for the other debuggers is the same. To debug a Ruby program from the start, you can use the command `rbdbgr`
+このデモでは、[[Ruby 1.9 debugger|http://github.com/rocky/rb-trepanning]] を使ってみます。私がいま開発中のものです。別のデバッガでも操作は同様です。これを使って Ruby プログラムをデバッグするには、`trepan` を使います。
+For demonstration, I'll use a new [[Ruby 1.9 debugger|http://github.com/rocky/trepan]] that I've been working on. However the operation for the other debuggers is the same. To debug a Ruby program from the start, you can use the command `trepan`
 
-`M-x rbdbgr gcd.rb 3 5`
+`M-x trepan gcd.rb 3 5`
 
 起動にあたって、過去の履歴を探します。何をしようとしているのが表示されます。
-For the invocation that is suggested, the rbdbgr command searches the invocation history and that is what is going on here.
+For the invocation that is suggested, the trepan command searches the invocation history and that is what is going on here.
 
 2つの枠が表示されています。上側がデバッガコマンド枠、下側がソースコード枠です。枠の配置は rdebug のものほど凄くはないです。以前と同様に、ソースコード枠の端には現在実行中の位置を示す矢印が置かれています。
 I now have two windows, a debugger command window on top and the source-code window on bottom. The window layout here is not as advanced as it is in the custom interface for rdebug. As before, there is an arrow in the fringe area of the source-code window to show you the statement you are about to run. 
