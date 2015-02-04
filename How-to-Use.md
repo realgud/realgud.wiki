@@ -76,6 +76,12 @@ The editor uses marks in the source buffer. However if you edit the program and 
 <a name="backtrace-buffer">
 ## Backtrace buffer ##
 
-Recently I've been working on a backtrace buffer. To get that set up, issue from a debugger command window
+I've been working on a backtrace buffer. To get that set up, issue from a debugger command window:
 
-    M-x realgud-backtrace-init
+    M-x realgud:backtrace-init
+
+Or in a source buffer in short-key mode:
+    
+    M-x realgud:window-bt 
+
+which is by default bound to the key "F" (for *frame*). 
