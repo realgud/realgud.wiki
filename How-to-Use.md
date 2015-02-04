@@ -3,9 +3,9 @@
 * [Loading and Unloading realgud](#loading-unloading)
 * [Supported Debuggers](#supported-debuggers)
 * [History Ring](#history-ring)
-* [Short-key mode](short-key mode)
-* [Editor marks in source buffer](editor-marks)
-* [Backtrace buffer](backtrace-buffer)
+* [Short-key mode](#short-key mode)
+* [Editor marks in source buffer](#editor-marks)
+* [Backtrace buffer](#backtrace-buffer)
 
 See also the notes for specific buffers:
 
