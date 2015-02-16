@@ -32,7 +32,7 @@ And, of course, to reload do an unload followed by a load.
 
 <a name="supported-debuggers">
 ## Supported Debuggers ##
-Ses [[Debuggers Supported]] for a list of debuggers that are supported.
+See [[Debuggers Supported]] for a list of debuggers that are supported.
 
 Except for _gdb_, there are function aliases to the names without `realgud:`. For example:
 
