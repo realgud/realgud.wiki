@@ -34,13 +34,15 @@ And, of course, to reload do an unload followed by a load.
 ## Supported Debuggers ##
 See [[Debuggers Supported]] for a list of debuggers that are supported.
 
-Except for _gdb_, there are function aliases to the names without `realgud:`. For example:
+When there is no conflict with command from another package like *gud*, there are function aliases to the names without `realgud:`. For example:
 
     M-x trepan
 
 is the same as
 
     M-x realgud:trepan
+
+This means `gud`, `perldb`, `pdb`, and `jdb` (among possibly others) need to have the `realgud:` prefix if you want the realgud to run these.
 
 You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
 
