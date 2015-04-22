@@ -33,7 +33,7 @@ not:
    setBreakpoint 5
 ```
 
-Furthermore, commands that take parameters need to have the parenthesis, while those that don't should not have parenthesis. Some of this may get addressed in a future release of nodejs. I've addressed some of this in my fork off of that [trpeanjs](http://github.com/rocky/trepanjs).
+Furthermore, commands that take parameters need to have the parenthesis, while those that don't should not have parenthesis. Some of this may get addressed in a future release of nodejs. I've addressed some of this in my fork off of that [trepanjs](http://github.com/rocky/trepanjs).
 
 A buffer containing your Node.js source code will henceforth be known as a **source buffer**.
 
