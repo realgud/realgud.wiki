@@ -24,6 +24,17 @@ You are now ready to debug.
 
 <a name="nodejs"/>
 # Debugging with nodejs
+I'm sure you all know this, so recall then that debugger commands in nodejs use javascirpt syntax. As such, when a command needs a parameter, you give that as you would in JavaScript. For example you type:
+```js
+   setBreakpoint(5)
+```
+not:
+```
+   setBreakpoint 5
+```
+
+Furthermore, commands that take parameters need to have the parenthesis, while those that don't should not have parenthesis. Some of this may get addressed in a future release of nodejs. I've addressed some of this in my fork off of that [trpeanjs](http://github.com/rocky/trepanjs).
+
 A buffer containing your Node.js source code will henceforth be known as a **source buffer**.
 
 Use the command buffer to debug Node.js.  Issue command `help` for a list of commands.
