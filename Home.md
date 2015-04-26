@@ -2,6 +2,7 @@ Welcome to the GNU Emacs realgud wiki!
 
 * [[How to Install]]
 * [[Features]]
+* [[Customizing Colors]]
 * [[How to Use]]
 * [[Presentations]]
 * [[Debuggers Supported]]
