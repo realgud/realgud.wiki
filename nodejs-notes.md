@@ -1,3 +1,5 @@
+_Note: because of difficulties in providing support to the stock nodejs debugger, I forked that code and wrote [trepanjs](https://www.npmjs.com/package/trepanjs). Integration of trepanjs into realgud is better._
+
 ##### Table of Contents
 
 * [Getting Started](#getting-started)
