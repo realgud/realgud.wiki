@@ -70,7 +70,7 @@ Add these files into git:
 
     $ git add *
 
-Above I copied from *trepan*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point.
+Above I copied from *trepan*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
 
 Since we are coping from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly. Also look for and change exensions from Ruby to yours. Ruby extensions, for example end in '.rb'.
 
