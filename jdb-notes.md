@@ -1,4 +1,4 @@
-*realgud:jdb* support is experimental. That means it is be flaky and largely untested.
+*realgud:jdb* support is experimental. That means it is flaky and largely untested.
 
 To invoke `M-x realgud:jdb`. Remember `M-x jdb` will invoke the *another* Emacs package, *gud*.
 
