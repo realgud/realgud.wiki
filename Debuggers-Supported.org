@@ -4,6 +4,7 @@ Debuggers we currently support are:
 |[[http://bashdb.sf.net][bashdb]]                | realgud:bashdb    | bash debugger |
 |byebug                                          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/rocky/realgud-byebug][http://github.com/realgud-byebug]] |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]  | realgud:trepan.pl | trepanning debugger for Perl5 |
+|debugger2                                       | realgud:rdb2     | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]]                                   
 |gdb                                             | realgud:gdb       | /gdb/ . See also [[gdb-notes]] |
 |[[https://github.com/rocky/ssa-interp/wiki][gub]]| realgud:gub              | Go SSA interpreter debugger |
 |[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| realgud:jdb             | Java debugger. See also [[jdb-notes]] |
