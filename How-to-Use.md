@@ -12,7 +12,7 @@ See also the notes for specific buffers:
   * [[gdb notes]]
   * [[jdb notes]]  
   * [[nodejs notes]]
-
+  * [[ipdb notes]]
 
 <a name="loading-unloading"/>
 ## Loading and Unloading ##
