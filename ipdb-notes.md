@@ -4,7 +4,7 @@ When invoking `M-x realgud:ipdb` RealGUD will ask you how to invoke the interpre
 Run ipdb (like this): ipdb <path_to_python_file>
 ```
 
-However, note that `ipdb` is not technically a binary in Python installations, so entering `ipdb <path_to_python_file` will not work. A good solution is to define a script called `ipdb` that invokes the debugger as:
+However, note that `ipdb` is not technically a standard binary provided by IPython, so entering `ipdb <path_to_python_file` will **not** work. A good solution is to define a script called `ipdb` that invokes the debugger as:
 
 ```
 #!/bin/bash
