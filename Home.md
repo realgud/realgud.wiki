@@ -10,5 +10,6 @@ Welcome to the GNU Emacs realgud wiki!
   * [[gdb notes]]
   * [[jdb notes]]  
   * [[nodejs notes]]
+  * [[ipdb notes]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
