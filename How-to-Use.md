@@ -3,7 +3,7 @@
 * [Loading and Unloading realgud](#loading-unloading)
 * [Supported Debuggers](#supported-debuggers)
 * [History Ring](#history-ring)
-* [Short-key mode](#short-key mode)
+* [Short-key mode](#short-key-mode)
 * [Editor marks in source buffer](#editor-marks)
 * [Backtrace buffer](#backtrace-buffer)
 
@@ -60,7 +60,7 @@ For gdb, in order to track source automatically, inside gdb issue:
 
 The debugger saves marks in a history ring at the places in source buffers that you have stopped at. To move around M-up and M-down in the debugger command buffer. (The command buffer is where you enter debugger commands which is attached to the debugger process. It is some sort of comint shell.
 
-<a name="short-key mode">
+<a name="short-key-mode">
 ## Short-key mode ##
 
 There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step through.
