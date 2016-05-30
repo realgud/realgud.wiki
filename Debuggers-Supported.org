@@ -7,7 +7,7 @@ Debuggers we currently support are:
 |debugger2                                       | realgud:rdb2     | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]]                                   
 |gdb                                             | realgud:gdb       | /gdb/ . See also [[gdb-notes]] |
 |[[https://github.com/rocky/ssa-interp/wiki][gub]]| realgud:gub              | Go SSA interpreter debugger |
-|ipdb                                            | realgud:ipdb              | ipython enhanced pdb for Python
+|ipdb                                            | realgud:ipdb              | ipython enhanced pdb for Python. See also [[ipdb-notes]]
 |[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| realgud:jdb             | Java debugger. See also [[jdb-notes]] |
 |[[https://github.com/rocky/kshdb/wiki][kshdb]]  | realgud:kshdb             | Korn Shell 93 |
 |nodejs                                          | realgud:nodejs            | Node.js (Javascript) debugger |
