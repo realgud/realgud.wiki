@@ -64,15 +64,15 @@ When tracking the stopped position, the source buffer by default is in a minor m
 More Debuggers Available
 ------------------------
 
-There are about 14 debuggers that are currently available in contrast
-to gud's 7 or so. See [[Debuggers-Supported]] for a list.
+There are about 24 or debuggers that are currently available in contrast
+to gud's 7 or so. See [[Debuggers-Supported]] for a list. Some debuggers are maintained as separate projects.
 
 Many of the debuggers we support are more recent
 than those in *gud* and thus they are the *only* Emacs front-end to those
 debuggers. Some of gud's debuggers are pretty obscure such as those
 for *sdb*, *xdb* and *jdb*.
 
-If there are several debuggers for a given programming-language intrepreter, they share common programning-language code.
+If there are several debuggers for a given programming-language interpreter, they share common programming-language code.
 
 <a name="debugger-facility"/>
 Facility to add more debuggers
