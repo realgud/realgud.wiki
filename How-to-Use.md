@@ -67,7 +67,7 @@ There is a "short-key" mode which can be used in source buffers which allows sin
 
 The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
 
-When working with multiple files, you may launch the debugger against one file (e.g. in Python `main.py`) and still want to use the short-key mode on a different file. To do so, you need to attach any file where you want to use short-key mode to the original debugger command buffer. If you haven't done so yet, the shortcut `C-x C-a C-q` allows you to do so. It will prompt you to choose one that it's running. Once you enter it, you are all set.
+When working with multiple files, you may launch the debugger against one file (e.g. `main.py`) but want to use the `short-key mode` on a different file (e.g. if `main.py` uses a function defined in a different file that you want to debug). To do so, you need to attach any file where you want to use short-key mode to the original debugger command buffer. If you haven't done so yet, the shortcut `C-x C-a C-q` allows you to do so. It will prompt you to choose one that it's running. Once you enter it, you are all set.
 
 <a name="editor-marks">
 ## Editor marks in source buffer ##
