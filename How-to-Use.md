@@ -5,7 +5,6 @@
 * [History Ring](#history-ring)
 * [Short-key mode](#short-key mode)
 * [Editor marks in source buffer](#editor-marks)
-* [Working with multiple files](#multiple-files)
 * [Backtrace buffer](#backtrace-buffer)
 
 See also the notes for specific buffers:
@@ -68,6 +67,7 @@ There is a "short-key" mode which can be used in source buffers which allows sin
 
 The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
 
+When working with multiple files, you may launch the debugger against one file (e.g. in Python `main.py`) and still want to use the short-key mode on a different file. To do so, you need to attach any file where you want to use short-key mode to the original debugger command buffer. If you haven't done so yet, the shortcut `C-x C-a C-q` allows you to do so. It will prompt you to choose one that it's running. Once you enter it, you are all set.
 
 <a name="editor-marks">
 ## Editor marks in source buffer ##
@@ -88,3 +88,4 @@ Or in a source buffer in short-key mode:
     M-x realgud:window-bt 
 
 which is by default bound to the key "F" (for *frame*). 
+
