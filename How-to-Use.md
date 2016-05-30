@@ -5,7 +5,7 @@
 * [History Ring](#history-ring)
 * [Short-key mode](#short-key mode)
 * [Editor marks in source buffer](#editor-marks)
-* [Working with multiple files]
+* [Working with multiple files]J(#multiple-files)
 * [Backtrace buffer](#backtrace-buffer)
 
 See also the notes for specific buffers:
