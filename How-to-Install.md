@@ -31,8 +31,7 @@ Install [el-get](https://github.com/dimitri/el-get). You may need *autom4te* whi
 <a name="prereqs"/>
 ### Prerequisites ###
 
-* Emacs, of course. Version 23 or newer. (I prefer Emacs 24). If you are using Emacs 23 or an early Emacs 24, make sure to have
-* [cl-lib](http://elpa.gnu.org/packages/cl-lib-0.2.el) installed.
+* Emacs, of course. Version 24 or newer. 
 * *git*
 * *autoconf* and *autoreconf* to build the configure script. Usually *autoreconf* comes with an *autoconf* package
 * GNU Make -- or, even better, [remake](http://bashdb.sf.net/remake).
