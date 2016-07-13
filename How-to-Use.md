@@ -67,7 +67,7 @@ There is a "short-key" mode which can be used in source buffers which allows sin
 
 The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
 
-If you're having key mapping conflicts with other mode (e.g. `evil-mode`), you can assign a prefix to the same key shortcuts by adding the following hook for assigning prefix
+If you're having key mapping conflicts with other mode (e.g. `evil-mode`), you can assign a prefix to the same key shortcuts by adding the following hook:
 
     (add-hook 'realgud-short-key-mode-hook
             (lambda ()
