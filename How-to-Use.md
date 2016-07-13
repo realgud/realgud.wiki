@@ -67,6 +67,12 @@ There is a "short-key" mode which can be used in source buffers which allows sin
 
 The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
 
+If you're having key mapping conflicts with other mode (e.g. `evil-mode`), you can assign a prefix to the same key shortcuts by adding the following hook for assigning prefix
+
+    (add-hook 'realgud-short-key-mode-hook
+            (lambda ()
+              (local-set-key "\C-c" realgud:shortkey-mode-map)))
+
 ### Multiple files ###
 You may want to launch the debugger against one file (e.g. `main.py`) and use `short-key mode` on other files (e.g. if `main.py` uses a function defined in a module that you want to debug). You need to attach each file where you want to use `short-key mode` to the debugger command buffer. You can do so with the shortcut `C-x C-a C-q`. It will prompt you to choose one that it's running. Once you enter it, you are all set.
 
