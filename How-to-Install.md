@@ -58,7 +58,6 @@ In particular:
 * [emacs-test-simple](http://github.com/rocky/emacs-test-simple) for unit testing.
 * [emacs-load-relative](http://github.com/rocky/emacs-load-relative) for internal program linking
 * [emacs-loc-changes](http://github.com/rocky/emacs-loc-changes) for tracking line locations in a buffer
-* list-utils
 
 Installing each is the same process. The following script will clone (or update if already existing locally) each repository and attempt to build and install the package to the default __target__ location:
 
