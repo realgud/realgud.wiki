@@ -23,7 +23,7 @@ If you want *realgud* to track source location when the debugger is paused for i
 1. when the program is stopped for input
 1. the source code location is it is stopped at 
 
-*realgud* uses regular expressions to parse output strings to pick out information. These regular expressions are defined in an intialization file called *init.el*; this is located below a directory with the debugger name. And that directory in turn is located under the directory `realgud/debugger`. For example, for the bash debugger called *bashdb*, the initialization file with the regular expression definitions is `realgud/debugger/bashdb/init.el`.
+*realgud* uses regular expressions to parse output strings to pick out information. These regular expressions are defined in an initialization file called *init.el*; this is located below a directory with the debugger name. And that directory in turn is located under the directory `realgud/debugger`. For example, for the bash debugger called *bashdb*, the initialization file with the regular expression definitions is `realgud/debugger/bashdb/init.el`.
 
 Continuing to use *bashdb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It might look similar to one of the lines below:
 ```
@@ -41,19 +41,19 @@ Somewhere before that prompt, you should see a line that describes where the pro
 <a name="fork"/>
 ## Fork code ##
 
-If you have a github account, there is a [button for forking the code](https://github.com/rocky/emacs-dbgr/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/rocky/emacs-dbgr.git`.
+If you have a github account, there is a [button for forking the code](https://github.com/realgud/realgud/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/realgud/realgud.git`.
 
 <a name="check-fork"/>
 ### Make sure forked code works ###
 
-See install instructions to see that it works. You don't actually have to install the code to develop from it, but you should make sure that it works. `emacs-dbgr` uses a couple of other packages; so those emacs packages have to be installed.
+See install instructions to see that it works. You don't actually have to install the code to develop from it, but you should make sure that it works. `realgud` uses a couple of other packages; so those emacs packages have to be installed.
 
-But `emacs-dbgr` does not have to be installed per se. I generally run the code directly from the development directory.
+But `realgud` does not have to be installed per se. I generally run the code directly from the development directory.
 
 <a name="new-files"/>
 ## Add Debugger Files ##
 
-* Add a directory under `emacs-dbgr/realgud/debugger`.
+* Add a directory under `realgud/realgud/debugger`.
 * Copy all of the emacs lisp source files (*.el* files) from one of the other debuggers into this directory
 * One of those files has the name of the old debugger in it. Change that to the new debugger name
 
@@ -72,7 +72,7 @@ Add these files into git:
 
 Above I copied from *trepan*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
 
-Since we are copying from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly. Also look for and change exensions from Ruby to yours. Ruby extensions, for example end in '.rb'.
+Since we are copying from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly. Also look for and change extensions from Ruby to yours. Ruby extensions, for example end in '.rb'.
 
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
 
