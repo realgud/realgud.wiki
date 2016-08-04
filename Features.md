@@ -43,7 +43,7 @@ At this point you may want to turn on tracking what's going on with emacs buffer
 Switching between debuggers in a command shell, e.g. *gdb* and *ruby-debug*
 -----------------------------------------------------------
 
-Somethimes you may want to switch between debuggers possibly because your program can be debugged in several levels. For example if you are using *ruby-debug* to debug your Ruby program and you need to switch to *gdb* to debug at a lower level, that can be done.
+Sometimes you may want to switch between debuggers possibly because your program can be debugged in several levels. For example if you are using *ruby-debug* to debug your Ruby program and you need to switch to *gdb* to debug at a lower level, that can be done.
 
 Inside the command buffer sell, you can switch debugger using `M-x realgud-track-set-debugger`. You'll be prompted for a debugger name.
 
