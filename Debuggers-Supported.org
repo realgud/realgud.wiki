@@ -1,4 +1,4 @@
-Debuggers we currently support are:
+Debugger interfaces available are:
 
 | *Name*                                         | *Invocation*      | *What* |
 |[[http://bashdb.sf.net][bashdb]]                | realgud:bashdb    | bash debugger |
