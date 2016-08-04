@@ -1,0 +1,2 @@
+* location tracking in gawk for stepping doesn't work. However if you run `frame 0`, the response will put in print the location in a way that _realgud_ will recognize.
+* Remember to add the `-D` (for debugging) in the command invocation.
