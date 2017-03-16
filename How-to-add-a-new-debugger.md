@@ -40,6 +40,7 @@ Somewhere before that prompt, you should see a line that describes where the pro
 ```
 
 <a name="fork"/>
+
 ## Fork code ##
 
 If you have a github account, there is a [button for forking the code](https://github.com/realgud/realgud/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/realgud/realgud.git`.
@@ -53,6 +54,7 @@ See install instructions to see that it works. You don't actually have to instal
 But `realgud` does not have to be installed per se. I generally run the code directly from the development directory.
 
 <a name="new-files"/>
+
 ## Add Debugger Files ##
 
 * Add a directory under `realgud/realgud/debugger`.
@@ -79,6 +81,7 @@ Since we are copying from a Ruby debugger and your debugger might not be for the
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
 
 <a name="check-lang"/>
+
 ### Separate Programming Language from Debugger? ###
 
 If there are several debuggers for a programming language you might want to split out programming language things from debugger-specific things. This is done in `emacs-dbgr/realgud/lang`.
@@ -92,6 +95,7 @@ In the example above, the new debugger I was using is *ghci* and I copyied from 
 In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside GNU Emacs of course).
 
 <a name="customize"/>
+
 ### Special Customizations to Pay Attention To ###
 
 The file `init.el` has regular expressions that are specific to debugger output. When a comint process sees one of these strings, some action may trigger. For example, when it sees a source location, it my cause that source to appear in another Emacs window. Therefore, by far this is the most important file to pay attention to. There is a special section for file *init.el* below.
@@ -99,6 +103,7 @@ The file `init.el` has regular expressions that are specific to debugger output.
 In `core.el` there is a `-parse-cmd-args` function that is used to build a command line to invoke the debugger. What's tricky here is that we have to separate options that might be for the debugger from those that might be for the program. And we need to pick out the script name.
 
 <a name="init.el"/>
+
 ### Customize file `init.el`
 
 Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *bashdb*, the variable name is *realgud-bashdb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
