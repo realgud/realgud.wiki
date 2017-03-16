@@ -16,6 +16,7 @@ Here are the steps to add a new debugger.
 * [Share back!](#share)
 
 <a name="prereqs"/>
+
 ## Do I have the prerequisites? ##
 
 If you want *realgud* to track source location when the debugger is paused for input, it needs to know:
@@ -44,6 +45,7 @@ Somewhere before that prompt, you should see a line that describes where the pro
 If you have a github account, there is a [button for forking the code](https://github.com/realgud/realgud/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/realgud/realgud.git`.
 
 <a name="check-fork"/>
+
 ### Make sure forked code works ###
 
 See install instructions to see that it works. You don't actually have to install the code to develop from it, but you should make sure that it works. `realgud` uses a couple of other packages; so those emacs packages have to be installed.
@@ -82,6 +84,7 @@ Since we are copying from a Ruby debugger and your debugger might not be for the
 If there are several debuggers for a programming language you might want to split out programming language things from debugger-specific things. This is done in `emacs-dbgr/realgud/lang`.
 
 <a name="modify-code"/>
+
 ### Modify that code ###
 
 In the example above, the new debugger I was using is *ghci* and I copyied from the *trepan* debugger. So let's continue with that.
@@ -117,6 +120,7 @@ The way I test a new debugger against each regular expression is by writing a te
 And as before change occurrences of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside Emacs's `**scratch**` buffer to set up variables and test regular expressions.
 
 <a name="automess"/>
+
 ### Adjust Build Boilerplate: *configure* and *Makefile* ###
 
 Have *configure.ac* create a *Makefile* for your new debugger directory.
@@ -155,12 +159,14 @@ Recreate a configure script using the *autoreconf* command, and then gen a newly
 ```
 
 <a name="add-to-list"/>
+
 ### Add Debugger to List of Debuggers ###
 
 Add the new debugger path name to *realgud.el*, and adjust the
 comment in that file to include the new debugger.
 
 <a name="test"/>
+
 ## Test ##
 
 Some may say that this step is out of order and that you should have writing the tests in conjunction with or even *before* you were modifying the code. 
@@ -170,6 +176,7 @@ Either way, writing tests can save you time and hassle. And this is just as true
 Furthermore, that for the most part you can just cut and paste existing tests that I have written for some other debugger.
 
 <a name="share"/>
+
 ## Share back!  ##
 
 After everything works, if you have a github account please send back merge request. Maybe you'll just have better tests than the existing ones. That's cool too! 
