@@ -15,6 +15,7 @@ See also the notes for specific buffers:
   * [[ipdb notes]]
 
 <a name="loading-unloading"/>
+
 ## Loading and Unloading ##
 
 To load the package:
@@ -31,6 +32,7 @@ To unload the package
 And, of course, to reload do an unload followed by a load.
 
 <a name="supported-debuggers">
+
 ## Supported Debuggers ##
 See [[Debuggers Supported]] for a list of debuggers that are supported.
 
@@ -56,6 +58,7 @@ For gdb, in order to track source automatically, inside gdb issue:
     set annotate 1
 
 <a name="history-ring">
+
 ## History Ring ##
 
 The debugger saves marks in a history ring at the places in source buffers that you have stopped at. To move around M-up and M-down in the debugger command buffer. (The command buffer is where you enter debugger commands which is attached to the debugger process. It is some sort of comint shell.
@@ -84,6 +87,7 @@ The editor uses marks in the source buffer. However if you edit the program and 
     M-x loc-change-clear-buffer
 
 <a name="backtrace-buffer">
+
 ## Backtrace buffer ##
 
 I've been working on a backtrace buffer. To get that set up, issue from a debugger command window:
