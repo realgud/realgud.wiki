@@ -59,7 +59,7 @@ running program rather than at the outset. In those debuggers, there
 is often an alternate command you can run which appends `-delayed`
 after the debugger-name. Specifically:
 
-   M-x trepan2-delayed
+    M-x trepan2-delayed
 
 works like `trepan2` but the program is run from the outset via invoking
 Python and it will stop only after the debugger is called from the
