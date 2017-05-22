@@ -10,7 +10,7 @@
 See also the notes for specific buffers:
 
   * [[gdb notes]]
-  * [[jdb notes]]  
+  * [[jdb notes]]
   * [[nodejs notes]]
   * [[ipdb notes]]
 
@@ -38,20 +38,32 @@ See [[Debuggers Supported]] for a list of debuggers that are supported.
 
 When there is no conflict with command from another package like *gud*, there are function aliases to the names without `realgud:`. For example:
 
-    M-x trepan
+    M-x trepan2
 
 is the same as
 
-    M-x realgud:trepan
+    M-x realgud:trepan2
 
 This means `gud`, `perldb`, `pdb`, and `jdb` (among possibly others) need to have the `realgud:` prefix if you want the realgud to run these.
 
-You can also attach a debugger tracking mode to an existing comint shell.  Inside a shell buffer:
+You can also attach a debugger tracking mode to an existing comint
+shell.  Inside a shell buffer:
 
     M-x realgud-track-mode
 
 You will be asked for the name of a buffer. Use one of the names above without `realgud-`. For example,
 _trepan_.
+
+Some debuggers have the ability to call the debugger from inside a
+running program rather than at the outset. In those debuggers, there
+is often an alternate command you can run which appends `-delayed`
+after the debugger-name. Specifically:
+
+   M-x trepan2-delayed
+
+works like `trepan2` but the program is run from the outset via invoking
+Python and it will stop only after the debugger is called from the
+with program such as via `from trepan.api import debug; debug()`.
 
 For gdb, in order to track source automatically, inside gdb issue:
 
@@ -96,8 +108,7 @@ I've been working on a backtrace buffer. To get that set up, issue from a debugg
     M-x realgud:backtrace-init
 
 Or in a source buffer in short-key mode:
-    
-    M-x realgud:window-bt 
 
-which is by default bound to the key "F" (for *frame*). 
+    M-x realgud:window-bt
 
+which is by default bound to the key "F" (for *frame*).
