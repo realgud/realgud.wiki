@@ -4,7 +4,7 @@ Debugger interfaces available are:
 |[[http://bashdb.sf.net][bashdb]]                | realgud:bashdb    | bash debugger |
 |byebug                                          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]] |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]  | realgud:trepan.pl | trepanning debugger for Perl5 |
-|debugger2                                       | realgud:rdb2     | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]]                                   
+|debugger2                                       | realgud:rdb2     | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]]
 |dgawk (incomplete)                              | realgud:dgawk             | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]] |
 |gdb                                             | realgud:gdb       | /gdb/ . See also [[gdb-notes]] |
 |[[https://github.com/rocky/ssa-interp/wiki][gub]]| realgud:gub              | Go SSA interpreter debugger |
@@ -14,7 +14,7 @@ Debugger interfaces available are:
 |lldb  (incomplete)                              | realgud:lldb              | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]] |
 |nodejs                                          | realgud:nodejs            | Node.js (Javascript) debugger; trepanjs works better with realgud |
 |perldb                                          | realgud:perldb            | stock Perl5 debugger |
-|pdb                                             | realgud:pdb               | Stock CPython debugger ; trepan2 or trepan3k works better with realgud |
+|pdb                                             | realgud:pdb               | Stock CPython debugger ; trepan2 or trepan3k works better with realgud. See also [[pdb-notes]]|
 |pry                                             | realgud:pry               | Ruby pry debugger via [[http://github.com/realgud/realgud-pry][http://github.com/realgud/realgud-pry]] |
 |[[http://bashdb.sourceforge.net/pydb/][pydb]]   | realgud:pydb              | slighly enhanced /pdb/ for Python 2.3-2.5 |
 |[[http://bashdb.sf.net/remake][remake]]         | realgud:remake            | GNU Make |
