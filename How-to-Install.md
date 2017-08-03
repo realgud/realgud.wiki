@@ -1,6 +1,6 @@
 ##### Table of Contents
 
-* [From MELPA](#from-melpa)
+* [From ELPA or MELPA](#from-melpa)
 * [From el-get](#from-el-get)
 * [From Source Code](#from-source)
   * [Prerequisites](#prereqs)
@@ -9,7 +9,10 @@
 
 
 <a name="from-melpa"/>
-## From [MELPA](melpa.milkbox.net) ##
+
+## From ELPA or [MELPA](melpa.milkbox.net) ##
+
+Generally an older, stable version is stored in ELPA. So just run `M-x package-install realgud`. For MELPA: 
 
 Install [MELPA](http://melpa.milkbox.net/#installing).
 
@@ -26,9 +29,11 @@ Install [el-get](https://github.com/dimitri/el-get). You may need *autom4te* whi
 
 
 <a name="from-source"/>
+
 ## From Source Code ##
 
 <a name="prereqs"/>
+
 ### Prerequisites ###
 
 * Emacs, of course. Version 24 or newer. 
@@ -50,6 +55,7 @@ This installs the sources into the default shared emacs libraries as determined 
 If you want to change add options to *configure* such as changing where to install the emacs code, see the full instructions below.
 
 <a name="full-instructions"/>
+
 ### The full instructions... ###
 
 This package uses some other emacs packages which must be installed first.
