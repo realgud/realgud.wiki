@@ -14,3 +14,19 @@ ipython -c "%run -d $@"
 The script above should be in `PATH` so that you can invoke it directly as `ipdb <path_to_python_file>` from RealGUD.
 
 Some users may also find it useful to combine `RealGUD:ipdb` with the functionality provided by [isend-mode](https://github.com/ffevotte/isend-mode.el). `isend-mode` allows one to attach any buffer to any other buffer running an interpreter so that you can select a code region on the former and then press `C-RET` to "send it" to (evaluate it on) the latter. Together, this allows for quick contextual code evaluation anywhere in a program.
+
+## Removing ANSI color escape sequences
+
+Sometime _ipdb_ will display ANSI escape sequence in the command prompt like this:
+
+    (running realgud:ipdb): [6n[Jipdb> [6D[6C[6D[J[6n[Jipdb> [6D[6C
+
+One solution is to create a shell script which disables ANSI controls. Here is a bash script which works via
+_ipython_ : 
+
+    #!/bin/bash
+    ipython --simple-prompt -i -c "%run -d $@"
+
+Then in emacs when running realgud:ipdb, when asked what command to use, just switch out ipdb with whatever you name the executable file.
+
+On OS X you will need the following package though: https://github.com/purcell/exec-path-from-shell
