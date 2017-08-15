@@ -17,12 +17,11 @@ Some users may also find it useful to combine `RealGUD:ipdb` with the functional
 
 ## Removing ANSI color escape sequences
 
-Sometime _ipdb_ will display ANSI escape sequence in the command prompt like this:
+Sometimes in certain emacs environments, `ipdb` will display ANSI escape sequences in the command prompt like this:
 
     (running realgud:ipdb): [6n[Jipdb> [6D[6C[6D[J[6n[Jipdb> [6D[6C
 
-One solution is to create a shell script which disables ANSI controls. Here is a bash script which works via
-_ipython_ : 
+One solution is to create modify the above script to ANSI controls. Here is the above bash script modified:
 
     #!/bin/bash
     ipython --simple-prompt -i -c "%run -d $@"
