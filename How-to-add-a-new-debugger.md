@@ -182,7 +182,7 @@ Having made changes, at some point you'll probably want push that back to github
 
 ```console
 $ PROJECT='your project' # e.g. git@github.com:realgud/realgud-maxima.git
-$ remote add origin $PROJECT
+$ git remote set-url origin $PROJECT
 $ git push -u origin master
 ```
 
