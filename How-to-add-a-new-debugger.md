@@ -11,7 +11,6 @@ Here are the steps to add a new debugger.
   * [Special Customizations to Pay Attention To](#customize)
   * [Customize init.el](#init.el)
   * [Adjust Build Boilerplate](#automess)
-  * [Add Debugger to List of Debuggers](#add-to-list)
 * [Test](#test)
 * [Share back!](#share)
 
@@ -119,68 +118,51 @@ One can start with a minimal number of definitions and add more, the two most cr
 
 * loc &mdash; a regular expression that describes a location where the debugger is stopped
 * prompt &mdash; regular expression that describes a command prompt
+* command-hash &mdash; a mapping of standard realgud debugger commands to the specific debugger commands
 
-See the comments in an existing `init.el` file for more keys and what they control.
+For that the command-hash, see `realgud-cmd:default-hash` defined in `realgud/common/send.el` for a complete list.
+In general we use the `gdb` name as the standard name. For example, for the "step in" debugger concept we use "step", for the "step over" debugger concept we use "next". 
+
+Also see the comments in an existing `init.el` file for more hash keys and what they control.
 
 An interactive way that I use to test regular expressions is to go in the `*scratch*` buffer and use the 
 `string-match` function. For example to test the maxima prompt, I would evaluate: 
 
 ```
-(string-match "^(%i[0-9]+) " "(%i1) ")
+(string-match "^(dbm:[0-9]+) " "(dbm:1) ")
 ```
 
 But having put in the mental effort to come up with these kinds of example, one should capture this in a test that 
 gets run regularly.
 
-Their is generally test program just for the regular expressions. This is done in directory `tests`. For debugger *maxima* this file would be called `/test/test-regexp-maxima.el`.
+There is usually a test program just for the regular expressions. This is done in directory `tests`. For debugger *maxima* this file would be called `/test/test-regexp-maxima.el`.
 
 The simple test framework `test-simple` allows you to evaluate the buffer inside to run the buffer as well as run it in a batch emacs. And you can evaluate pieces via *eval-last-expression* inside the file as well as inside Emacs's `**scratch**` buffer. I sometimes use the scratch buffer to set up variables.
 
 <a name="automess"/>
 
-### Adjust Build Boilerplate: *configure* and *Makefile* ###
+### *configure* and *Makefile* ###
 
-Have *configure.ac* create a *Makefile* for your new debugger directory.
-Here is an example of a diff of old and new lines
-```
-		 realgud/debugger/bashdb/Makefile \
-		 realgud/debugger/gdb/Makefile \
- +		 realgud/debugger/ghci/Makefile \
-		 realgud/debugger/gub/Makefile \
-```
-I keep these lines in in alphabetical order.
+In `Makefile.am` your debugger subdirectory should already be listed in *SUBDIRS* Makefile variable as a result of
+changing file content above. You might want to double check though: 
 
-In *realgud/debugger/Makefile.am* add your debugger to the *SUBDIRS* Makefile variable. Here is an example of a diff of old and new lines:
-```
- - SUBDIRS = bashdb gdb gub kshdb pdb perldb pydb pydbgr rdebug remake \
- + SUBDIRS = bashdb gdb gub ghci kshdb pdb perldb pydb pydbgr rdebug remake \
-```
-
-Recreate a configure script using the *autoreconf* command, and then gen a newly-generated Makefile created for your new debugger directory:
+Here is an example for maxima:
 
 ```console
-    $ autoreconf -i
-    $ ./configure
-    checking for a BSD-compatible install... /usr/bin/install -c
-    checking whether build environment is sane... yes
-    ...
-    checking for emacs... /usr/local/bin/emacs
-    checking where .elc files should go... /usr/local/share/emacs/site-lisp
-    checking that generated files are newer than configure... done
-    configure: creating ./config.status
-    config.status: creating Makefile
-    config.status: creating realgud/Makefile
-    ...
-    config.status: creating realgud/debugger/ghci/Makefile
-    ...
+SUBDIRS = maxima
 ```
 
-<a name="add-to-list"/>
+Recreate a configure script using the *autoreconf* command, and then gen a newly-generated Makefile created for your new debugger directory. There is however a shell script called `autogen.sh` that does this for you: 
 
-### Add Debugger to List of Debuggers ###
 
-Add the new debugger path name to *realgud.el*, and adjust the
-comment in that file to include the new debugger.
+```console
+$ $SHELL ./autogen.sh
+autoreconf: Entering directory `.'
+...
+Running configure with --enable-maintainer-mode 
+...
+config.status: creating test/Makefile
+```
 
 <a name="test"/>
 
