@@ -7,7 +7,7 @@ Here are the steps to add a new debugger.
   * [Check Forked Code](#check-clone)
 * [Change Debugger Files](#change-files)
   * [Separate Language?](#check-lang)
-  * [Modify Code](#modify-code)
+  * [Modify Code](#change-code)
   * [Special Customizations to Pay Attention To](#customize)
   * [Customize init.el](#init.el)
   * [Adjust Build Boilerplate](#automess)
@@ -30,7 +30,7 @@ For example, for the lldb debugger under the github project realgud-lldb, the in
 Continuing to use *lldb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It's prompt looks like 
 
 ```
-   (lldb)
+(lldb)
 ```
 
 Other debuggers however can vary the prompt a bit more. For the bash debugger prompts can look similar to one of the lines below:
@@ -68,6 +68,7 @@ But `realgud` does not have to be installed per se. I generally run the code dir
 
 * Under the directory you cloned, e.g. `realgud-lldb`, will be a directory with the suffix, e.g. `lldb`. Change that to your new name, e.g. `maxima`. 
 * There will also be a elisp _file_ with the `.el` suffix the same name as the directory. e.g. `realgud-lldb.el` Change that as well.
+* There may be some tests in the `tests` directory that have the old debugger name in them. Change those files as well.
 
 For concreteness, in the example below I will use the Maxima debugger *maxima* copied from lldb debugger *lldb*:
 
@@ -77,6 +78,8 @@ For concreteness, in the example below I will use the Maxima debugger *maxima* c
     $ cd realgud-$NEW_NAME
     $ git mv $OLD_NAME $NEW_NAME
     $ git mv realgud-${OLD_NAME}.el realgud-${NEW_NAME}.el 
+    $ git mv ${NEW_NAME}/${OLD_NAME}.el $NEW_NAME/${NEW_NAME}.el
+    $ git mv test/test-regexp-${OLD_NAME}.el test/test-regexp-${NEW_NAME}.el
 
 Above I copied from *lldb*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
 
@@ -90,11 +93,11 @@ Sine we are copying from lldb, and that debugs C programs, you will find in `tes
 
 If there are several debuggers for a programming language you might want to split out programming language things from debugger-specific things. This is done in `emacs-dbgr/realgud/lang`.
 
-<a name="modify-code"/>
+<a name="change-code"/>
 
-### Modify Elisp files ###
+### Modify contents of the Elisp files ###
 
-In the example above, the new debugger I was using is *maxima* and I copyied from the *lldb* debugger project. So let's continue with that.
+In the example above, the new debugger I was using is *maxima* and I copied from the *lldb* debugger project. So let's continue with that.
 
 In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'lldb' to 'maxima' (inside GNU Emacs of course).
 
