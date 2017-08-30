@@ -3,9 +3,9 @@ Here are the steps to add a new debugger.
 ##### Table of Contents
 
 * [Prerequisites](#prereqs)
-* [Fork code](#fork)
-  * [Check Forked Code](#check-fork)
-* [Add Debugger Files](#new-files)
+* [Fork code](#clone)
+  * [Check Forked Code](#check-clone)
+* [Change Debugger Files](#change-files)
   * [Separate Language?](#check-lang)
   * [Modify Code](#modify-code)
   * [Special Customizations to Pay Attention To](#customize)
@@ -24,9 +24,16 @@ If you want *realgud* to track source location when the debugger is paused for i
 1. when the program is stopped for input
 1. the source code location is it is stopped at 
 
-*realgud* uses regular expressions to parse output strings to pick out information. These regular expressions are defined in an initialization file called *init.el*; this is located below a directory with the debugger name. And that directory in turn is located under the directory `realgud/debugger`. For example, for the bash debugger called *bashdb*, the initialization file with the regular expression definitions is `realgud/debugger/bashdb/init.el`.
+*realgud* uses regular expressions to parse output strings to pick out information. These regular expressions are defined in an initialization file called *init.el*; this is located below a directory with the debugger name. 
+For example, for the lldb debugger under the github project realgud-lldb, the initialization file with the regular expression definitions is `realgud-lldb/lldb/init.el`.
 
-Continuing to use *bashdb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It might look similar to one of the lines below:
+Continuing to use *lldb* as an example debugger, when that debugger is stopped for input, its prompt starts on a new line. It's prompt looks like 
+
+```
+   (lldb)
+```
+
+Other debuggers however can vary the prompt a bit more. For the bash debugger prompts can look similar to one of the lines below:
 ```
 bashdb<(1)>
 bashdb<10>
@@ -39,44 +46,41 @@ Somewhere before that prompt, you should see a line that describes where the pro
 (/etc/init.d/apparmor:35):
 ```
 
-<a name="fork"/>
+<a name="clone"/>
 
-## Fork code ##
+## Clone a similar realgud-related code ##
 
-If you have a github account, there is a [button for forking the code](https://github.com/realgud/realgud/fork). [Having a github account](https://github.com/signup/free) is probably the easiest approach. If you don't have a github account but use git, you can clone the code: `git clone git://github.com/realgud/realgud.git`.
+We are going to use as a template the realgud-lldb code, and the new debugger I am going add is one for maxima.
 
-<a name="check-fork"/>
+To clone the code: `git clone git://github.com/realgud/realgud-lldb.git realgud-maxima`.
 
-### Make sure forked code works ###
+<a name="check-clone"/>
+
+### Make sure realgud and forked code works ###
 
 See install instructions to see that it works. You don't actually have to install the code to develop from it, but you should make sure that it works. `realgud` uses a couple of other packages; so those emacs packages have to be installed.
 
 But `realgud` does not have to be installed per se. I generally run the code directly from the development directory.
 
-<a name="new-files"/>
+<a name="change-files"/>
 
-## Add Debugger Files ##
+## Modify Debugger Files ##
 
-* Add a directory under `realgud/realgud/debugger`.
-* Copy all of the emacs lisp source files (*.el* files) from one of the other debuggers into this directory
-* One of those files has the name of the old debugger in it. Change that to the new debugger name
+* Under the directory you cloned, e.g. `realgud-lldb`, will be a directory with the suffix, e.g. `lldb`. Change that to your new name, e.g. `maxima`. 
+* There will also be a elisp _file_ with the `.el` suffix the same name as the directory. e.g. `realgud-lldb.el` Change that as well.
 
-For concreteness, in the example below I will use the Haskell debugger *ghci* copied from Ruby debugger *trepan*:
+For concreteness, in the example below I will use the Maxima debugger *maxima* copied from lldb debugger *lldb*:
 
-    $ OLD_NAME=trepan
-    $ NEW_NAME=ghci
-    $ mkdir emacs-dbgr/realgud/debugger/$NEW_NAME
-    $ cd emacs-dbgr/realgud/debugger/$NEW_NAME
-    $ cp ../${OLD_NAME}/*.el ../${OLD_NAME}/Makefile.am .
-    $ mv ${OLD_NAME}.el ${NEW_NAME}.el
+    $ OLD_NAME=lldb
+    $ NEW_NAME=maxima
+    $ git clone git://github.com/realgud/realgud-${OLD_NAME}.git realgud-$NEW_NAME
+    $ cd realgud-$NEW_NAME
+    $ git mv $OLD_NAME $NEW_NAME
+    $ git mv realgud-${OLD_NAME}.el realgud-${NEW_NAME}.el 
 
-Add these files into git:
+Above I copied from *lldb*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
 
-    $ git add *
-
-Above I copied from *trepan*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
-
-Since we are copying from a Ruby debugger and your debugger might not be for the Ruby Programming language, you should search for occurrences of "Ruby" (or "ruby") and change that code accordingly. Also look for and change extensions from Ruby to yours. Ruby extensions, for example end in '.rb'.
+Sine we are copying from lldb, and that debugs C programs, you will find in `test/lldb` some C files. You will want to change those examples.
 
 **Note:** Every file in the debugger you should be able to *eval* inside Emacs and it will pull in other files that it needs.
 
@@ -88,11 +92,11 @@ If there are several debuggers for a programming language you might want to spli
 
 <a name="modify-code"/>
 
-### Modify that code ###
+### Modify Elisp files ###
 
-In the example above, the new debugger I was using is *ghci* and I copyied from the *trepan* debugger. So let's continue with that.
+In the example above, the new debugger I was using is *maxima* and I copyied from the *lldb* debugger project. So let's continue with that.
 
-In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'trepan' to 'ghci' (inside GNU Emacs of course).
+In the files just copied, [Change all occurrences](http://stackoverflow.com/questions/270930/using-emacs-to-recursively-find-and-replace-in-text-files-not-already-open) of 'lldb' to 'maxima' (inside GNU Emacs of course).
 
 <a name="customize"/>
 
@@ -117,9 +121,9 @@ See the comments in an existing `init.el` file for more keys and what they contr
 
 The way I test a new debugger against each regular expression is by writing a test program for the regular expressions. This is done in directory `tests`. For debugger *ghci* copying again from an existing test for *trepan*:
 
-    $ OLD_NAME=trepan
-    $ NEW_NAME=ghci
-    $ cd emacs-dbgr/test
+    $ OLD_NAME=lldb
+    $ NEW_NAME=maxima
+    $ cd realgud-${OLD_NAME}/test
     $ cp test-regexp-${OLD_NAME}.el test-regexp-${NEW_NAME}.el
 
 And as before change occurrences of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside Emacs's `**scratch**` buffer to set up variables and test regular expressions.
