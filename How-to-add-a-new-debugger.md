@@ -182,8 +182,8 @@ Having made changes, at some point you'll probably want push that back to github
 
 ```console
 $ PROJECT='your project' # e.g. git@github.com:realgud/realgud-maxima.git
-remote add origin git@github.com:$PROJECT
-git push -u origin master
+$ remote add origin git@github.com:$PROJECT
+$ git push -u origin master
 ```
 
 After everything works, if you have a github account please send back merge request. Maybe you'll just have better tests than the existing ones. That's cool too! 
