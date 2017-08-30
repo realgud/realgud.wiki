@@ -113,7 +113,7 @@ In `core.el` there is a `-parse-cmd-args` function that is used to build a comma
 
 ### Customize file `init.el`
 
-Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *bashdb*, the variable name is *realgud-bashdb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
+Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *lldb*, the variable name is *realgud-lldb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
 
 One can start with a minimal number of definitions and add more, the two most critical are:
 
@@ -122,14 +122,19 @@ One can start with a minimal number of definitions and add more, the two most cr
 
 See the comments in an existing `init.el` file for more keys and what they control.
 
-The way I test a new debugger against each regular expression is by writing a test program for the regular expressions. This is done in directory `tests`. For debugger *ghci* copying again from an existing test for *trepan*:
+An interactive way that I use to test regular expressions is to go in the `*scratch*` buffer and use the 
+`string-match` function. For example to test the maxima prompt, I would evaluate: 
 
-    $ OLD_NAME=lldb
-    $ NEW_NAME=maxima
-    $ cd realgud-${OLD_NAME}/test
-    $ cp test-regexp-${OLD_NAME}.el test-regexp-${NEW_NAME}.el
+```
+(string-match "^(%i[0-9]+) " "(%i1) ")
+```
 
-And as before change occurrences of *trepan* to *ghci*, and perhaps Ruby to your programming language. You can evaluate the test inside emacs to see that it works. You can also evaluate expressions via *eval-last-expression*. Sometimes I work inside Emacs's `**scratch**` buffer to set up variables and test regular expressions.
+But having put in the mental effort to come up with these kinds of example, one should capture this in a test that 
+gets run regularly.
+
+Their is generally test program just for the regular expressions. This is done in directory `tests`. For debugger *maxima* this file would be called `/test/test-regexp-maxima.el`.
+
+The simple test framework `test-simple` allows you to evaluate the buffer inside to run the buffer as well as run it in a batch emacs. And you can evaluate pieces via *eval-last-expression* inside the file as well as inside Emacs's `**scratch**` buffer. I sometimes use the scratch buffer to set up variables.
 
 <a name="automess"/>
 
