@@ -153,7 +153,7 @@ There are a few ways in which a debugger can get called, and largely this module
 
 Sometimes, the debugger is separate from the programming language it debugs, such as in `gdb`, and sometimes it integral to the programming language system and is simply a flag, such as in `remake`.
 
-Often there is a file-name-like parameter in the invocation that serves as the thing you want to debug, but sometimes especially in remote debugging, there is no name. The file-name parameter, realgud uses in the name of the buffer process when the applicable.
+Often there is a filename-like parameter in the invocation that serves as the thing you want to debug, but sometimes especially in remote debugging, there is no name. The filename parameter, realgud uses in naming of the buffer process when applicable.
 
 These issues come into play in customizing the functions `realgud:xxx-parse-args` and `realgud:xxx-suggest-invocation`. (The _xxx_ is replaced with the debugger name you are working on.)
 
