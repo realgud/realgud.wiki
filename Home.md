@@ -14,5 +14,6 @@ Welcome to the GNU Emacs realgud wiki!
   * [[nodejs notes]]
   * [[pdb notes]]
   * [[gawk notes]]
+* [[spacemacs]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
