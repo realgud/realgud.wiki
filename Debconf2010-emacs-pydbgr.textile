@@ -1,3 +1,5 @@
+Note: names have changed since I wrote this. I gave a talk in Poland on a debugger which at that time was called "rdbgr". I was told by the Poles that this name was really unpronounceable. When you are told by someone who speaks Polish that your name is unpronounceable, you really have a problem. (Ask a Pole to speak a Polish tongue twister sometime.) So "pydb" and "pydbgr" have been renamed to "trepan2" and "trepan3k". The name of this package "dbgr" has been of course been renamed to "realgud". I have Mike Welles to thank for the name "trepan".
+
 I've worked on a number of debuggers listed here. I use Emacs as a front-end to them. When you install the debuggers bashdb or pydb in Debian, you get an Emacs interface to these debuggers. The interfaces underneath use the "Grand Unified Debuggger", or gud.el, but GUD has a number of issues. So I am rewriting the debugger interface from scratch so there is one single code base.
 
 Shown is the link which describes how to install the Emacs package.
