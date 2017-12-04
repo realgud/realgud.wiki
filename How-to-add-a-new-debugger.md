@@ -118,15 +118,19 @@ In `core.el` there is a `-parse-cmd-args` function that is used to build a comma
 
 ### Customize file `init.el`
 
-Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *lldb*, the variable name is *realgud-lldb-pat-hash*. That has specific regular expressions for various kinds of things are accessed via as keys in *realgud-lldb-pat-hash*.
+Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *lldb*, the variable name is *realgud-lldb-pat-hash*.
 
-One can (and should!) start with a minimal number of definitions. Later, add more. The two most critical are:
+One can (and should!) start with a minimal number of definitions in
+this hash. Later, add more. The two most critical are:
 
-* loc &mdash; a regular expression that describes a location in the source code you are
-* prompt &mdash; regular expression that describes a command prompt
-* command-hash &mdash; a mapping of standard realgud debugger commands to the specific debugger commands
+* `loc` &mdash; a regular expression that describes a location in the source code you are
+* `prompt` &mdash; regular expression that describes a command prompt
 
-For a list of key/command names that could go in the command-hash, see `realgud-cmd:default-hash` defined in `realgud/common/send.el`.
+There is another import hash table called
+realgud-*xxx*-command-hash. This has a mapping of standard realgud
+debugger commands to the specific debugger commands
+
+For a list of key/command names that could go in that command-hash, see `realgud-cmd:default-hash` defined in `realgud/common/send.el`.
 In general we use the `gdb` name as the standard name. For example, for the "step in" debugger concept we use "step", for the "step over" debugger concept we use "next".
 
 Also see the comments in an existing `init.el` file for more hash keys and what they control.
