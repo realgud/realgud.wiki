@@ -86,7 +86,7 @@ For concreteness, in the example below I will use the Maxima debugger *maxima* c
     $ git mv ${NEW_NAME}/${OLD_NAME}.el $NEW_NAME/${NEW_NAME}.el
     $ git mv test/test-regexp-${OLD_NAME}.el test/test-regexp-${NEW_NAME}.el
 
-Above I copied from *lldb*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar.
+Above I copied from *lldb*, but if there is another debugger that is similar to your new one, you might want to use that one instead. If not but there is another supported debugger for the same programming language, that might also be a good starting point. If there's not a debugger for the same programming language but a *similar* programming language, I'd suggest using that. For example, C and C++ are similar. As a last resort, debuggers for dynamic interpreted languages like Perl, Python, Ruby, POSIX shell (bash, zsh, ksh), or JavaScript work very differently from static compiled languages like C, C++, Go, or Java. If your debugger is for the former camp, start out with `realgud-lldb`. If it is in the latter camp, start out with `realgud-pry`.
 
 Since we are copying from *lldb*, and that debugs C programs, you will find in `test/lldb` some C files. You will want to change those examples.
 
@@ -118,15 +118,15 @@ In `core.el` there is a `-parse-cmd-args` function that is used to build a comma
 
 ### Customize file `init.el`
 
-Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *lldb*, the variable name is *realgud-lldb-pat-hash*. In that has specific regular expressions for various kinds of things are accessed via as keys in that hash.
+Most of `init.el` are regular expressions for matching output. The regular expressions are stored in a buffer-local variable called realgud-*xxx*-pat-hash where *xxx* is the name of the debugger. For example, for *lldb*, the variable name is *realgud-lldb-pat-hash*. That has specific regular expressions for various kinds of things are accessed via as keys in *realgud-lldb-pat-hash*.
 
-One can start with a minimal number of definitions and add more, the two most critical are:
+One can (and should!) start with a minimal number of definitions. Later, add more. The two most critical are:
 
-* loc &mdash; a regular expression that describes a location where the debugger is stopped
+* loc &mdash; a regular expression that describes a location in the source code you are
 * prompt &mdash; regular expression that describes a command prompt
 * command-hash &mdash; a mapping of standard realgud debugger commands to the specific debugger commands
 
-For that the command-hash, see `realgud-cmd:default-hash` defined in `realgud/common/send.el` for a complete list.
+For a list of key/command names that could go in the command-hash, see `realgud-cmd:default-hash` defined in `realgud/common/send.el`.
 In general we use the `gdb` name as the standard name. For example, for the "step in" debugger concept we use "step", for the "step over" debugger concept we use "next".
 
 Also see the comments in an existing `init.el` file for more hash keys and what they control.
