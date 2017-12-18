@@ -11,6 +11,7 @@ Here I'll list things that are not found in the "Grand Unified Debugger" which c
 * [Facility to add more debuggers](#debugger-facility)
 
 <a name="multiple-debug"/>
+
 Multiple Debug Sessions
 -----------------------
 
@@ -21,6 +22,7 @@ Instead, we store debugger state inside the process buffer associated with the d
 
 
 <a name="debug-attach"/>
+
 Attaching to an existing debugger session in a comint-shell
 -----------------------------------------------------------
 
@@ -40,6 +42,7 @@ Sometimes inside a shell you may start or attach a debugger. For example inside 
 At this point you may want to turn on tracking what's going on with emacs buffers so you can see track changes source code as code progresses. Simply run `M-x realgud-track-mode`. The first time you will be prompted for a name of a debugger. If you want to change the debugger later, use `M-x dbgr-track-set-debugger`. If you want to temporarily disable tracking debugging use `M-x dbgr-track-mode-disable`.
 
 <a name="debugger-switch"/>
+
 Switching between debuggers in a command shell, e.g. *gdb* and *ruby-debug*
 -----------------------------------------------------------
 
@@ -48,12 +51,14 @@ Sometimes you may want to switch between debuggers possibly because your program
 Inside the command buffer sell, you can switch debugger using `M-x realgud-track-set-debugger`. You'll be prompted for a debugger name.
 
 <a name="history-ring"/>
+
 Seeing where you previously stopped and moving back
 -----------------------------------------------------------
 
 As you step along in the program where you have previously stopped is recorded in a history ring. You can see in faded fringe arrows where you have previously been. Use `M-up` and `M-down` to back and forth to the prior stopping points.
 
 <a name="shortkey-mode"/>
+
 Single keystroke debugger commands inside the source code
 -----------------------------------------------------------
 
@@ -61,6 +66,7 @@ When tracking the stopped position, the source buffer by default is in a minor m
 
 
 <a name="more-debuggers"/>
+
 More Debuggers Available
 ------------------------
 
@@ -75,6 +81,7 @@ for *sdb*, *xdb* and *jdb*.
 If there are several debuggers for a given programming-language interpreter, they share common programming-language code.
 
 <a name="debugger-facility"/>
+
 Facility to add more debuggers
 ------------------------
 
