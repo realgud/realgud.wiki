@@ -17,3 +17,5 @@ Welcome to the GNU Emacs realgud wiki!
 * [[spacemacs]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
+
+* [[Workarounds]]
