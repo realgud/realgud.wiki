@@ -1,7 +1,8 @@
 Large files (>1k lines) may not work with bashdb/emacs until "frame 0" is run under the bashdb interpreter. A workaround is to send this automatically at debugger startup. Credit to "rocky" for development.
 https://github.com/realgud/realgud/issues/205#issuecomment-354851601
 
-`(defun bashdb-large (&optional opt-cmd-line no-reset)
+`
+(defun bashdb-large (&optional opt-cmd-line no-reset)
   (interactive)
   (let ((cmd-buf
 	 (realgud:run-debugger "bashdb"
@@ -18,4 +19,5 @@ https://github.com/realgud/realgud/issues/205#issuecomment-354851601
 		(realgud-command "frame 0" nil nil nil)
 		)))
       )
-    ))`
+    ))
+`
