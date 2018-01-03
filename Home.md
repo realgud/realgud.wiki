@@ -19,4 +19,3 @@ Welcome to the GNU Emacs realgud wiki!
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
 
-* [[Workarounds]]
