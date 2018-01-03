@@ -8,6 +8,7 @@ Welcome to the GNU Emacs realgud wiki!
 * [[Presentations]]
 * [[Debuggers Supported]]
 * Notes on specific debuggers
+  * [[bashdb nodes]]
   * [[gdb notes]]
   * [[ipdb notes]]
   * [[jdb notes]]  
