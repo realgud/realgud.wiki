@@ -50,7 +50,7 @@ When realgud sees a source-file location mentioned, it will edit that
 buffer and put it into "short-key" mode, unless short-key mode has
 been disabled.
 
-One thing that has confused people is that when you first enter `gdb1
+One thing that has confused people is that when you first enter `gdb`
 such as via `M-x realgud:gdb`, you might not see a source file
 location tracked. And that is simply because there has been no gdb
 output that indicates a source file file.
