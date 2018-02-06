@@ -1,14 +1,14 @@
 To invoke `M-x realgud:gdb`. Remember `M-x gdb` will invoke the *another* Emacs package, *gdb-mi*.
 
-Gdb can attach to an existing running process using its `-p` flag. If this is what you want to do, you can supply that as in the invocation string given to *realgud:gdb*. For example
+Gdb can attach to an existing running process using its `-p` flag. If this is what you want to do, you can supply that as in the invocation string given to *realgud:gdb* or use the command `realgud:gdb-pid`. For example
 
 ```
    # in a shell
    $ my-gdb-debuggable-command arg1, arg2 ...
 
    # in emacs
-   M-x realgud:gdb
-   Run gdb (like this): gdb -p <running-process-id>
+   M-x realgud:gdb-pid
+   Enter the pid that gdb should attach to:
 ```
 
 
