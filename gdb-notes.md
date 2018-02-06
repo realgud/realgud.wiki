@@ -38,7 +38,7 @@ Z^Z/home/janne/dev/gdb/test.cpp:14:125:beg:0x400501
 
 There is also the *gdb* command `show annotate` to see the what the current annotation value is.
 
-realgud tracks source location lines by looking at gdb output like the
+realgud tracks source location lines by looking at _gdb_ output like the
 above. It will also notice the location mentioned when you set a breakpoint,
 from the gdb output that looks like:
 
@@ -50,9 +50,9 @@ When realgud sees a source-file location mentioned, it will edit that
 buffer and put it into "short-key" mode, unless short-key mode has
 been disabled.
 
-One thing that has confused people is that when you first enter `gdb`
+One thing that has confused people is that when you first enter _gdb_
 such as via `M-x realgud:gdb`, you might not see a source file
-location tracked. And that is simply because there has been no gdb
+location tracked. And that is simply because there has been no _gdb_
 output that indicates a source file file.
 
 The command `realgud:cmdbuf-info-describe` will show you which files
