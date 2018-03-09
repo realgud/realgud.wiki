@@ -1,7 +1,7 @@
 Debugger interfaces available are:
 
 | *Name*                                         | *Language(s)* | *Invocation*      | *Notes* |
-|[[http://bashdb.sf.net][bashdb]]                | bash          | realgud:bashdb    | bash debugger |
+|[[http://bashdb.sf.net][bashdb]]                | bash          | realgud:bashdb    | bash debugger. See [[https://github.com/realgud/realgud/wiki/bashdb-notes][bash notes]]. |
 |byebug                                          | Ruby          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]]. |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]| Perl | realgud:trepan.pl | trepanning debugger for Perl5. |
 |debugger2                                       | Ruby          | realgud:rdb2      | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]].|
