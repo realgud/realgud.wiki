@@ -12,7 +12,7 @@ Debugger interfaces available are:
 |[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| realgud:jdb             | Java debugger. See also [[jdb-notes]] |
 |[[https://github.com/rocky/kshdb/wiki][kshdb]]  | realgud:kshdb             | Korn Shell 9.3 |
 |lldb  (incomplete)                              | realgud:lldb              | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]].|
-|node debug (obsolete)                           | realgud:nodejs            | realgud "node debug" (Javascript) debugger is obsolete as of V.8.5.8 trepanjs works better with realgud.       |
+|node debug (obsolete)                           | realgud:nodejs            | realgud "node debug" (Javascript) debugger is obsolete as of V.8.5.8; trepanjs works better with realgud.       |
 |node inspect                                    | realgud:node-inspect      |[[http://github.com/realgud/realgud-inspect][http://github.com/realgud/realgud-node-inspect]] "node inspect" (Javascript) debugger introduced in V.6 using the chrome v8 inspector protocol. |
 |perldb                                          | realgud:perldb            | Stock Perl5 debugger. |
 |pdb                                             | realgud:pdb               | Stock CPython debugger ; trepan2. or trepan3k works better with realgud. See also [[pdb-notes]]|
