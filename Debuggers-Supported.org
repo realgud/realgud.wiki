@@ -1,17 +1,17 @@
 Debugger interfaces available are:
 
-| *Name*                                         | *Language* | *Invocation*      | *Notes* |
-|[[http://bashdb.sf.net][bashdb]]                | bash       | realgud:bashdb    | bash debugger |
-|byebug                                          | Ruby       | realgud:byebug  | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]] |
+| *Name*                                         | *Language(s)* | *Invocation*      | *Notes* |
+|[[http://bashdb.sf.net][bashdb]]                | bash          | realgud:bashdb    | bash debugger |
+|byebug                                          | Ruby          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]] |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]| Perl | realgud:trepan.pl | trepanning debugger for Perl5. |
-|debugger2                                       | Ruby       | realgud:rdb2      | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]].|
-|dgawk (incomplete)                              | AWK        | realgud:dgawk     | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]]. |
-|gdb                                             | many       | realgud:gdb       | /gdb/ . See also [[gdb-notes]]. |
-|[[https://github.com/rocky/ssa-interp/wiki][gub]]| Go        | realgud:gub       | Go SSA interpreter debugger |
-|ipdb                                            | Python     | realgud:ipdb      | ipython enhanced pdb for Python. See also [[ipdb-notes]]
+|debugger2                                       | Ruby          | realgud:rdb2      | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]].|
+|dgawk (incomplete)                              | AWK           | realgud:dgawk     | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]].|
+|[[https://www.gnu.org/software/gdb/][gdb]]      | multiple      | realgud:gdb       | See also [[gdb-notes]]. |
+|[[https://github.com/rocky/ssa-interp/wiki][gub]]| Go           | realgud:gub       | Go SSA interpreter debugger |
+|ipdb                                            | Python        | realgud:ipdb      | ipython enhanced pdb for Python. See also [[ipdb-notes]]
 |[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| Java |realgud:jdb | Java debugger. See also [[jdb-notes]] |
 |[[https://github.com/rocky/kshdb/wiki][kshdb]]  | ksh98      | realgud:kshdb     | Korn Shell 9.3 |
-|lldb  (incomplete)                              | many       | realgud:lldb      | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]].|
+|lldb  (incomplete)                              | multiple   | realgud:lldb      | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]].|
 |node debug (obsolete)                           | nodejs     | realgud:nodejs    | realgud "node debug" (Javascript) debugger is obsolete as of V.8.5.8; trepanjs works better with realgud.      |
 |[[https://nodejs.org/api/debugger.html][node inspect]]|nodejs| realgud:node-inspect      |Via [[http://github.com/realgud/realgud-node-inspect][realgud-node-inspect]] "node inspect" (Javascript) debugger introduced in V.6 using the chrome v8 inspector protocol. |
 |perldb                                          | Perl       | realgud:perldb    | Stock Perl5 debugger. |
