@@ -1,4 +1,7 @@
-_Note: because of difficulties in providing support to the stock nodejs debugger, I forked that code and wrote [trepanjs](https://www.npmjs.com/package/trepanjs). Integration of trepanjs into realgud is better._
+_Notes:_ 
+
+* This uses the older node protocol for version 6 and before. For the newer chrome v8 inspector protocol, see [realgud-node-inspect](https://github.com/realgud/realgud-node-inspect).
+* Because of difficulties in providing support to the stock nodejs debugger, I forked that older code and wrote [trepanjs](https://www.npmjs.com/package/trepanjs). Integration of trepanjs into realgud is better. The same thing needs to be done for the newer code. However even better would be use use [websocket for emaacs](https://github.com/ahyatt/emacs-websocket) using the v8 inspector protocol. Volunteers?
 
 ##### Table of Contents
 
