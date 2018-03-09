@@ -5,7 +5,7 @@ Debugger interfaces available are:
 |byebug                                          | Ruby          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]]. |
 |[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]| Perl | realgud:trepan.pl | trepanning debugger for Perl5. |
 |debugger2                                       | Ruby          | realgud:rdb2      | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]].|
-|dgawk (incomplete)                              | AWK           | realgud:dgawk     | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]]. See [[https://github.com/realgud/realgud/wiki/gawk-notes][gawk noes].|
+|dgawk (incomplete)                              | AWK           | realgud:dgawk     | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]]. See [[https://github.com/realgud/realgud/wiki/gawk-notes][gawk notes]].|
 |[[https://www.gnu.org/software/gdb/][gdb]]      | multiple      | realgud:gdb       | See also [[gdb-notes]]. |
 |[[https://github.com/rocky/ssa-interp/wiki][gub]]| Go           | realgud:gub       | Go SSA interpreter debugger. |
 |ipdb                                            | Python        | realgud:ipdb      | ipython enhanced pdb for Python. See also [[ipdb-notes]].
