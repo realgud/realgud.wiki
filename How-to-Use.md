@@ -11,7 +11,7 @@ See also the notes for specific buffers:
 
   * [[gdb notes]]
   * [[jdb notes]]
-  * [[nodejs notes]]
+  * [[node-debug-notes]]
   * [[ipdb notes]]
 
 <a name="loading-unloading"/>

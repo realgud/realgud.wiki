@@ -9,13 +9,13 @@ Welcome to the GNU Emacs realgud wiki!
 * [[Debuggers Supported]]
 * Notes on specific debuggers
   * [[bashdb notes]]
+  * [[gawk notes]]
   * [[gdb notes]]
   * [[ipdb notes]]
-  * [[jdb notes]]  
-  * [[nodejs notes]]
+  * [[jdb notes]]
+  * [[node-debug notes]]
+  * [[node-inspect notes]]
   * [[pdb notes]]
-  * [[gawk notes]]
 * [[spacemacs]]
 * [[How to add a new debugger]]
 * [[Miscellaneous comments regarding this code]]
-

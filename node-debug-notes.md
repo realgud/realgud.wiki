@@ -11,7 +11,7 @@ _Note: because of difficulties in providing support to the stock nodejs debugger
 # Getting Started
 Please refer to the [Node.js Debugger Manual & Documentation](http://nodejs.org/api/debugger.html) for more information about the built-in client debugger.
 
-To invoke the realgud nodejs debugger: `M-x realgud:nodejs`.
+To invoke the realgud nodejs debugger: `M-x realgud:node-debug`.
 
 When prompted in the minibuffer, execute the command to attach to the Node.js running in debug mode.  For example: `Run node (like this): node debug localhost:5858`
 
