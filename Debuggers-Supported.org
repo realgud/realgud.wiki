@@ -1,32 +1,32 @@
 Debugger interfaces available are:
 
-| *Name*                                         | *Invocation*      | *What* |
-|[[http://bashdb.sf.net][bashdb]]                | realgud:bashdb    | bash debugger |
-|byebug                                          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]] |
-|[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]  | realgud:trepan.pl | trepanning debugger for Perl5 |
-|debugger2                                       | realgud:rdb2     | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]]
-|dgawk (incomplete)                              | realgud:dgawk             | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]] |
-|gdb                                             | realgud:gdb       | /gdb/ . See also [[gdb-notes]] |
-|[[https://github.com/rocky/ssa-interp/wiki][gub]]| realgud:gub              | Go SSA interpreter debugger |
-|ipdb                                            | realgud:ipdb              | ipython enhanced pdb for Python. See also [[ipdb-notes]]
-|[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| realgud:jdb             | Java debugger. See also [[jdb-notes]] |
-|[[https://github.com/rocky/kshdb/wiki][kshdb]]  | realgud:kshdb             | Korn Shell 93 |
-|lldb  (incomplete)                              | realgud:lldb              | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]] |
-|nodejs                                          | realgud:node-debug        | "node debug" (Javascript) debugger; trepanjs works better with realgud    |
-|perldb                                          | realgud:perldb            | stock Perl5 debugger |
-|pdb                                             | realgud:pdb               | Stock CPython debugger ; trepan2 or trepan3k works better with realgud. See also [[pdb-notes]]|
-|pry                                             | realgud:pry               | Ruby pry debugger via [[http://github.com/realgud/realgud-pry][http://github.com/realgud/realgud-pry]] |
-|[[http://bashdb.sourceforge.net/pydb/][pydb]]   | realgud:pydb              | slighly enhanced /pdb/ for Python 2.3-2.5 |
-|[[http://bashdb.sf.net/remake][remake]]         | realgud:remake            | GNU Make |
-|[[http://bashdb.sf.net/ruby-debug][ruby-debug]] | realgud:rdebug            | Ruby |
-|[[https://github.com/rocky/rb-trepanning/wiki][trepanning]]| realgud:trepan | trepanning debugger for a patched Ruby 1.9 |
-|[[https://github.com/rocky/rb8-trepanning/wiki][rb8-trepanning]]|realgud:trepan8| MRI Ruby 1.8 and an unpatched YARV 1.9|
-
-|[[https://github.com/rocky/rbx-trepanning/wiki][rbx-trepanning]]|realgud:trepanx|trepanning debugger for Rubinius Ruby|
-|[[http://github.com/rocky/trepanjs][trepanjs]]   | realgud:trepanjs         | a more gdb-like debugger for nodejs |
-|[[https://code.google.com/p/python2-trepan][trepan2]]|realgud:trepan2|trepanning debugger python 2.5-2.7|
-|[[https://github.com/rocky/python3-trepan][trepan3k]]|realgud:trepan3k|trepanning debugger python 3.x|
-|[[https://github.com/rocky/zshdb/wiki][zshdb]]  | realgud:zshdb             | Zsh  |
+| *Name*                                         | *Language(s)* | *Invocation*      | *Notes* |
+|[[http://bashdb.sf.net][bashdb]]                | bash          | realgud:bashdb    | bash debugger. See [[https://github.com/realgud/realgud/wiki/bashdb-notes][bash notes]]. |
+|byebug                                          | Ruby          | realgud:byebug    | Ruby byebug debugger via [[http://github.com/realgud/realgud-byebug][http://github.com/realgud-byebug]]. |
+|[[https://github.com/rocky/Perl-Devel-Trepan/wiki][Devel::Trepan]]| Perl | realgud:trepan.pl | trepanning debugger for Perl5. |
+|debugger2                                       | Ruby          | realgud:rdb2      | Ruby debugger2 via [[http://github.com/rocky/realgud-ruby-debugger2]].|
+|dgawk (incomplete)                              | AWK           | realgud:dgawk     | GNU AWK debugger via [[http://github.com/realgud/realgud-dgawk][http://github.com/realgud/realgud-dgawk]]. See [[https://github.com/realgud/realgud/wiki/gawk-notes][gawk notes]].|
+|[[https://www.gnu.org/software/gdb/][gdb]]      | multiple      | realgud:gdb       | See also [[gdb-notes]]. |
+|[[https://github.com/rocky/ssa-interp/wiki][gub]]| Go           | realgud:gub       | Go SSA interpreter debugger. |
+|ipdb                                            | Python        | realgud:ipdb      | ipython enhanced pdb for Python. See also [[ipdb-notes]].
+|[[https://docs.oracle.com/javase/7/docs/technotes/tools/windows/jdb.html][jdb]]| Java |realgud:jdb | Java debugger. See also [[jdb-notes]]. |
+|[[https://github.com/rocky/kshdb/wiki][kshdb]]  | ksh98      | realgud:kshdb     | Korn Shell 9.3 |
+|lldb  (incomplete)                              | multiple   | realgud:lldb      | LLVM debugger via [[http://github.com/realgud/realgud-lldb][http://github.com/realgud/realgud-lldb]].|
+|node debug (obsolete)                           | nodejs     | realgud:node-debug | realgud "node debug" (Javascript) debugger is obsolete as of V.8.5.8; trepanjs works better with realgud.      |
+|[[https://nodejs.org/api/debugger.html][node inspect]]|nodejs| realgud:node-inspect      |Via [[http://github.com/realgud/realgud-node-inspect][realgud-node-inspect]] "node inspect" (Javascript) debugger introduced in V.6 using the chrome v8 inspector protocol. See [[https://github.com/realgud/realgud/wiki/nodejs-notes][node-debug-notes]]|
+|perldb                                          | Perl       | realgud:perldb    | Stock Perl5 debugger. |
+|pdb                                             | Python     | realgud:pdb       | Stock CPython debugger ; trepan2. or trepan3k works better with realgud. See also [[pdb-notes]].|
+|pry                                             | Ruby       | realgud:pry       | Ruby pry debugger via [[http://github.com/realgud/realgud-pry][http://github.com/realgud/realgud-pry]] |
+|[[http://bashdb.sourceforge.net/pydb/][pydb]]   | Python     | realgud:pydb      | slighly enhanced /pdb/ for Python 2.3-2.5. |
+|[[http://bashdb.sf.net/remake][remake]]         | GNU Make   |realgud:remake     | For GNU Make. |
+|[[http://bashdb.sf.net/ruby-debug][ruby-debug]] | Ruby       |realgud:rdebug     | For Ruby. |
+|[[https://github.com/rocky/rb-trepanning/wiki][trepanning]]|Ruby 1.9| realgud:trepan | trepanning debugger for a patched Ruby 1.9. |
+|[[https://github.com/rocky/rb8-trepanning/wiki][rb8-trepanning]] (obsolete)      |Ruby|realgud:trepan8| MRI Ruby 1.8 and an unpatched YARV 1.9.|
+|[[https://github.com/rocky/rbx-trepanning/wiki][rbx-trepanning]] (obsolete)      |rubinius|realgud:trepanx|trepanning debugger for Rubinius Ruby|
+|[[http://github.com/rocky/trepanjs][trepanjs]] (obsolete)    | nodejs            | realgud:trepanjs| a more gdb-like debugger for nodejs. However as of node v.8.5.8 this protocol is obsolete |
+|[[https://code.google.com/p/python2-trepan][trepan2]]| CPython 2 |realgud:trepan2|trepanning debugger python 2.5-2.7|
+|[[https://github.com/rocky/python3-trepan][trepan3k]]| CPython 3 |realgud:trepan3k|trepanning debugger python 3.x|
+|[[https://github.com/rocky/zshdb/wiki][zshdb]]  | zsh            | realgud:zshdb             | Zsh  |
 
 /Note: there are aliases on invocations to the names without the "realgud:" prefix where this won't conflict with another name. For example, you can use "trepan.pl" instead of "realgud:trepan.pl". However for gdb, you must use "realgud:gdb" as there is already another Emacs command "gdb"./
 
