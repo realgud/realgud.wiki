@@ -23,7 +23,7 @@ Debugger interfaces available are:
 |[[https://github.com/rocky/rb-trepanning/wiki][trepanning]]|Ruby 1.9| realgud:trepan | trepanning debugger for a patched Ruby 1.9. |
 |[[https://github.com/rocky/rb8-trepanning/wiki][rb8-trepanning]] (obsolete)      |Ruby|realgud:trepan8| MRI Ruby 1.8 and an unpatched YARV 1.9.|
 |[[https://github.com/rocky/rbx-trepanning/wiki][rbx-trepanning]] (obsolete)      |rubinius|realgud:trepanx|trepanning debugger for Rubinius Ruby|
-|[[http://github.com/rocky/trepanjs][trepanjs]] (obsolete)    | nodejs            | realgud:trepanjs| a more gdb-like debugger for nodejs. However as of node v.8.5.8 this protocol is obsolete |
+|[[http://github.com/rocky/trepanjs][trepanjs]]               | nodejs            | realgud:trepanjs| a more gdb-like debugger for nodejs. However as of node v.8.5.8 this protocol is obsolete |
 |[[https://code.google.com/p/python2-trepan][trepan2]]| CPython 2 |realgud:trepan2|trepanning debugger python 2.5-2.7|
 |[[https://github.com/rocky/python3-trepan][trepan3k]]| CPython 3 |realgud:trepan3k|trepanning debugger python 3.x|
 |[[https://github.com/rocky/zshdb/wiki][zshdb]]  | zsh            | realgud:zshdb             | Zsh  |
