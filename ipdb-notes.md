@@ -1,3 +1,5 @@
+Also make sure if you use a virtual Python environment like _pyenv_ or _virtualenv_ that the Emacs is running with the same environment settings that you want to run Python with. Since _ipdb_ and _pdb_ are virtually the same debugger with small changes, see also [[ipdb-notes]].
+
 When invoking `M-x realgud:ipdb` RealGUD will ask you how to invoke the interpreter with the following prompt:
 
 ```
