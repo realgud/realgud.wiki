@@ -15,3 +15,5 @@ Run pdb like this (pdb ...)
 
 enter `python -m pdb ...`
 
+Also make sure if you use a virtual Python environment like [_pyenv_](https://github.com/pyenv/pyenv) or [_virtualenv_](https://virtualenv.pypa.io/en/stable/) that the Emacs is running with the same environment settings that you want to run Python with. 
+
