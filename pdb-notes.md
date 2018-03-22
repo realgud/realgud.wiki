@@ -30,3 +30,4 @@ python version, which then itself knows about pdb. Otherwise it totally
 neglects other OS environment variables, and goes straight for the system
 installation of python, e.g. in `usr/bin/`.
 
+If you find yourself always wanting to run `python -m pdb` to invoke _pdb_, you can customize the Emacs variable name `realgud:pdb-command-name` so that it defaults to `python -m pdb`. 
