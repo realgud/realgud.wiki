@@ -13,7 +13,20 @@ or you can in response to
 Run pdb like this (pdb ...) 
 ```
 
-enter `python -m pdb ...`
+enter `python -m pdb ...`. This will also help with virtual envs (see below).
 
-Also make sure if you use a virtual Python environment like [_pyenv_](https://github.com/pyenv/pyenv) or [_virtualenv_](https://virtualenv.pypa.io/en/stable/) that the Emacs is running with the same environment settings that you want to run Python with. 
+## Virtual Environments
+
+If you use a virtual Python environment like [_pyenv_](https://github.com/pyenv/pyenv), [_virtualenv_](https://virtualenv.pypa.io/en/stable/) or an [_Anaconda environment_](https://conda.io/docs/user-guide/tasks/manage-environments.html), it is necessary to ensure that the Python file in Emacs is running with the same environment settings that you want to run Python with. For example, one might run `pyvenv-workon` to select the environment to work on. Then from within the file's buffer, run: `realgud:pdb`, which
+prompts for a command `Run pdb like this (pdb ...):`. Here you must alter the default to become:
+
+```
+python -m pdb myscript.py
+```
+
+That is, the user must explicitly call the pdb module using `python` plus the `-m`
+flag (for _module_); forcing it to be run using the current environment's
+python version, which then itself knows about pdb. Otherwise it totally
+neglects other OS environment variables, and goes straight for the system
+installation of python, e.g. in `usr/bin/`.
 
