@@ -6,6 +6,7 @@
 * [Short-key mode](#short-key-mode)
 * [Editor marks in source buffer](#editor-marks)
 * [Backtrace buffer](#backtrace-buffer)
+* [Stop position indicators](#stop-position-indicators)
 
 See also the notes for specific buffers:
 
@@ -93,6 +94,7 @@ If you're having key mapping conflicts with other mode (e.g. `evil-mode`), you c
 You may want to launch the debugger against one file (e.g. `main.py`) and use `short-key mode` on other files (e.g. if `main.py` uses a function defined in a module that you want to debug). You need to attach each file where you want to use `short-key mode` to the debugger command buffer. You can do so with the shortcut `C-x C-a C-q`. It will prompt you to choose one that it's running. Once you enter it, you are all set.
 
 <a name="editor-marks">
+
 ## Editor marks in source buffer ##
 
 The editor uses marks in the source buffer. However if you edit the program and then restart the debugger you may need to clear these marks with
@@ -112,3 +114,16 @@ Or in a source buffer in short-key mode:
     M-x realgud:window-bt
 
 which is by default bound to the key "F" (for *frame*).
+
+<a name="stop-position-indicators">
+
+## Stop Position Indicators ##
+While in the debugger, you will see one or more arrows to the left of the source code.  These arrows indicate stop positions.  They show the current position in the source code as well the debugging sequence followed.  The bottommost arrow indicates the current position within the source code.  Other indicators show previous stop points.  
+
+![Editor marks in the source buffer](https://user-images.githubusercontent.com/31748559/47866358-ea639480-ddd4-11e8-8881-18281fbf237c.png)
+
+In the image, we see that the bottom arrow (green) is at the definition of `main()`.  This is the current position of the debugger.  The other arrows indicate previous stop positions.  The middle arrow (orange) indicates the previous stop position.  The top arrow (pink) shows the position before last.  If we were to press `n`, the green arrow would move down to the `if` statement, the orange arrow would move to `main()`, and the pink arrow to `class`.  
+
+This behavior was obtained by progressively "next"-ing through the debugger (`n-n-n`).  Had we executed a different sequence, the arrows would be positioned to indicate that.  For example, the sequence `n-n-s` would position the bottom arrow at `main()`, the middle arrow at `def say_hello()`, and the top arrow at `class`.  Thus, the arrows indicate how the debugger has been used.  
+
+Stop position arrows are also visible in the debugger window next to the corresponding command.
