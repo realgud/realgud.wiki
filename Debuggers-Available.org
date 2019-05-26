@@ -16,7 +16,7 @@ Debugger interfaces available are:
 |[[https://nodejs.org/api/debugger.html][node inspect]]                                    | nodejs >= v8      | realgud:node-inspect | [[https://elpa.gnu.org/packages/realgud-node-inspect.html][ELPA realgud-node-inspect package]]. trepan-ni works better with realgud. See [[https://github.com/realgud/realgud/wiki/nodejs-notes][node-debug-notes]].|
 |perldb                                          | Perl              | realgud:perldb       | Stock Perl5 debugger. |
 |pdb                                             | Python            | realgud:pdb          | Stock CPython debugger ; trepan2. or trepan3k works better with realgud. See also [[pdb-notes]].|
-|pry                                             | Ruby              | realgud:pry          | [[https://melpa.org/#/realgud-pry][Melpa realgud-pry package]]. |
+|pry                                             | Ruby              | realgud:pry          | [[https://melpa.org/#/realgud-pry][MELPA realgud-pry package]]. |
 |[[http://bashdb.sourceforge.net/pydb/][pydb]]                                            | Python            | realgud:pydb         | slighly enhanced /pdb/ for Python 2.3-2.5. |
 |[[http://bashdb.sf.net/remake][remake]]                                          | GNU Make          | realgud:remake       | For GNU Make. |
 |[[http://bashdb.sf.net/ruby-debug][ruby-debug]]                                      | Ruby              | realgud:rdebug       | For Ruby. |
