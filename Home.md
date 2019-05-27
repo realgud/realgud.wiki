@@ -6,7 +6,7 @@ Welcome to the GNU Emacs realgud wiki!
 * [[How to Use]]
 * [[ANSI Terminal Escape appearing in buffers]]
 * [[Presentations]]
-* [[Debuggers Supported]]
+* [[Debuggers Available]]
 * Notes on specific debuggers
   * [[bashdb notes]]
   * [[gawk notes]]
