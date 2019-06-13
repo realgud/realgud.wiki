@@ -53,7 +53,7 @@ been disabled.
 One thing that has confused people is that when you first enter _gdb_
 such as via `M-x realgud:gdb`, you might not see a source file
 location tracked. And that is simply because there has been no _gdb_
-output that indicates a source file file.
+output that indicates a source file.
 
 The command `realgud:cmdbuf-info-describe` will show you which files
 that realgud has seen in the course of the run.
