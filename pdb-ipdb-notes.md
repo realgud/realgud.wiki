@@ -25,13 +25,27 @@ def hello(name):
 
 ```
 
-Start realgud with `M-x realgub:pdb` and and enable the debugger with `python -m pdb /path/to/main.py`.  Control of the debugger will be within `main.py` in a buffer called `*pdb main.py shell*`.
+Start realgud with `M-x realgub:pdb` and enable the debugger with `python -m pdb /path/to/main.py`.  Control of the debugger will be within `main.py` in a buffer called `*pdb main.py shell*`.
 
 ### Set a break point using pdb statments
 realgud respects calls to `pdb.set_trace()` within the source code.  In the sample project, were the `pdb.set_trace()` line uncommented, realgud would stop execution before the `print("Hello, " + name)` line as expected.
 
 ### Set a break point using the pdb interpreter 
 realgud respects calls from the pdb interpreter.  Calling `break module:5` (or `b module:5`) will set a break point before `print("Hello, " + name)`.
+
+```
+  1  	# main.py
+  2  	
+  3  ->	from module import hello
+  4  	
+  5  	hello("Alice")
+  6  	hello("Bob")
+[EOF]
+> c:\projects\test\main.py(3)<module>()
+-> from module import hello
+(Pdb) b module:5
+```
+
 
 ### Set a break point using realgud shortkey-mode
 realgud "shortkey-mode" can be enabled for a module by attaching the active command buffer:
