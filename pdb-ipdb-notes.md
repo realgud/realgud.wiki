@@ -1,6 +1,6 @@
 This page describes how to use realgud with the Python pdb and ipdb debuggers.
  
-Please consider sharing what you know/learn about using realgud with pdb/ipdb.  That these are the hardest to debuggers to support!  Many hands make for light work.
+Please consider sharing what you know/learn about using realgud with pdb/ipdb.  Note that these are the hardest to debuggers to support!  Many hands make for light work.
 
 # Notes pertaining to both pdb and ipdb
 This section uses "pdb" for the examples.  To use ipdb, replace "pdb" with "ipdb".
