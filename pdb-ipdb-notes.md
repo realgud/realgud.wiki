@@ -1,6 +1,47 @@
-# pdb
+This page describes how to use realgud with the Python pdb and ipdb debuggers.
+ 
+Please consider sharing what you know/learn about using realgud with pdb/ipdb.  That these are the hardest to debuggers to support!  Many hands make for light work.
 
-pdb is has the fewest capabilities of the various debuggers. Also it is the hardest to support by realgud and thus the worst supported. (But feel free to work on this to beef it up if you can.)
+# Notes pertaining to both pdb and ipdb
+This section uses "pdb" for the examples.  To use ipdb, replace "pdb" with "ipdb".
+
+## Setting breakpoints within a submodule
+
+There are several ways to set breakpoints within a module during debugging.  
+
+```python
+## Sample project ##
+
+# main.py
+from module import hello
+
+hello("Alice")
+hello("Bob")
+
+# module.py
+def hello(name):
+    # import pdb; pdb.set_trace()
+    print("Hello, " + name)
+
+```
+
+Start realgud with `M-x realgub:pdb` and and enable the debugger with `python -m pdb /path/to/main.py`.  Control of the debugger will be within `main.py` in a buffer called `*pdb main.py shell*`.
+
+### Set a break point using pdb statments
+realgud respects calls to `pdb.set_trace()` within the source code.  In the sample project, were the `pdb.set_trace()` line uncommented, realgud would stop execution before the `print("Hello, " + name)` line as expected.
+
+### Set a break point using the pdb interpreter 
+realgud respects calls from the pdb interpreter.  Calling `break module:5` (or `b module:5`) will set a break point before `print("Hello, " + name)`.
+
+### Set a break point using realgud shortkey-mode
+realgud "shortkey-mode" can be enabled for a module by attaching the active command buffer:
+
+1. Call `M-x realgud:attach-cmd-buffer` inside the `module.py` buffer
+2. Provide the command buffer `*pdb main.py shell*` (this can be `<tab>` completed)
+
+Once the command buffer has been attached, `b` can be used to set a break point.
+
+# pdb
 
 By default there is no `pdb` executable you can invoke at the outset although some packages for some OS distributions (e.g. GNU/Linux) do provide such a script. If you don't have such a script available you can write a POSIX shell script like this: 
 
@@ -44,7 +85,9 @@ When invoking `M-x realgud:ipdb` RealGUD will ask you how to invoke the interpre
 Run ipdb (like this): ipdb <path_to_python_file>
 ```
 
-However, note that `ipdb` is not technically a standard binary provided by IPython, so entering `ipdb <path_to_python_file` will **not** work.  We must use Python to load the `ipdb` module.  Modify the default prompt to read:
+However, note that `ipdb` is not technically a standard binary provided by IPython, so entering `ipdb <path_to_python_file` will **not** work.  We must use Python to load the `ipdb` module.  
+
+Modify the default prompt to read:
 
 ```
 Run ipdb (like this): python -m ipdb <path_to_python_file>
