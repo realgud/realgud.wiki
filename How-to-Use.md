@@ -13,7 +13,7 @@ See also the notes for specific buffers:
   * [[gdb notes]]
   * [[jdb notes]]
   * [[node-debug-notes]]
-  * [[ipdb notes]]
+  * [[pdb ipdb notes]]
 
 <a name="loading-unloading"/>
 
