@@ -1,6 +1,6 @@
-*realgud:jdb* support is experimental. That means it is flaky and largely untested.
+*realgud--jdb* support is experimental. That means it is flaky and largely untested.
 
-To invoke `M-x realgud:jdb`. Remember `M-x jdb` will invoke the *another* Emacs package, *gud*.
+To invoke `M-x realgud--jdb`. Remember `M-x jdb` will invoke the *another* Emacs package, *gud*.
 
 To get started, you'll need to set a breakpoint and then run the program. And in *jdb* this is done via the `stop in` and `run` commands. Here's an example:
 
