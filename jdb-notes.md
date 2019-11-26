@@ -28,7 +28,7 @@ Alternatively, you can attach to an existing session. Here's an example for how 
 ```
  $ java -cp . -Xdebug -Xrunjdwp:transport=dt_socket,server=y,address=6000 myJavaProgram.jar arg1 arg2
  # in Emacs now:
- M-x realgud:jdb
+ M-x realgud--jdb
  Run jdb (like this): jdb -attach 6000
  Set uncaught java.lang.Throwable
    Set deferred uncaught java.lang.Throwable
