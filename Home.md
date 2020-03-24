@@ -4,6 +4,7 @@ Welcome to the GNU Emacs realgud wiki!
 * [[Features]]
 * [[Customizing Colors]]
 * [[How to Use]]
+* [[Command Buffer]]
 * [[ANSI Terminal Escape appearing in buffers]]
 * [[Presentations]]
 * [[Debuggers Available]]
