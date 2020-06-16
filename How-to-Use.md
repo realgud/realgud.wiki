@@ -36,7 +36,7 @@ And, of course, to reload do an unload followed by a load.
 <a name="supported-debuggers">
 
 ## Supported Debuggers ##
-See [[Debuggers Supported]] for a list of debuggers that are supported.
+See [[Debuggers Available]] for a list of debuggers that are supported.
 
 When there is no conflict with command from another package like *gud*, there are function aliases to the names without `realgud:`. For example:
 
