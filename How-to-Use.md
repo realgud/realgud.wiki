@@ -100,7 +100,7 @@ You may want to launch the debugger against one file (e.g. `main.py`) and use `s
 
 The editor uses marks in the source buffer. However if you edit the program and then restart the debugger you may need to clear these marks with
 
-    M-x loc-change-clear-buffer
+    M-x loc-changes-clear-buffer
 
 <a name="backtrace-buffer">
 
