@@ -83,13 +83,15 @@ The debugger saves marks in a history ring at the places in source buffers that 
 
 There is a "short-key" mode which can be used in source buffers which allows single-keystroke commands, like "s" for step (into). And "n" for "next" or step through.
 
-The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key. To get back in use `<Ctrl-insert>`.
+The short-key mode makes the source read only. To get out of short-key mode, you can use the _insert_ key, or `Ctrl-x Ctrl-q` (command `realgud-short-key-mode`). To get back in use `Ctrl-x  Ctrl-q` or run something in the command buffer that causes a position to be shown, like `up 0` for gdb-like debuggers.
 
 If you're having key mapping conflicts with other mode (e.g. `evil-mode`), you can assign a prefix to the same key shortcuts by adding the following hook:
 
     (add-hook 'realgud-short-key-mode-hook
             (lambda ()
               (local-set-key "\C-c" realgud:shortkey-mode-map)))
+
+The field `src-shortkey?` of the structure `realgud-cmdbf-info` which is a buffer local varabile in the command buffer indicates whether source buffers should go into short-key mode.
 
 ### Multiple files ###
 You may want to launch the debugger against one file (e.g. `main.py`) and use `short-key mode` on other files (e.g. if `main.py` uses a function defined in a module that you want to debug). You need to attach each file where you want to use `short-key mode` to the debugger command buffer. You can do so with the shortcut `C-x C-a C-q`. It will prompt you to choose one that it's running. Once you enter it, you are all set.
