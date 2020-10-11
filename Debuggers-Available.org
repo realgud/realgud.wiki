@@ -29,6 +29,7 @@ Debugger interfaces available are:
 | [[http://github.com/rocky/trepanjs][trepanjs]]                  | nodejs <= v6  | ~realgud:trepanjs~     | a more gdb-like debugger for nodejs. However as of node v.8.5.8 this protocol is obsolete          |
 | [[https://github.com/rocky/python2-trepan][trepan2]]                   | CPython 2     | ~realgud:trepan2~      | [[https://pypi.org/project/trepan2/][Python 2 trepanning debugger]] for python 2.5-2.7                                                    |
 | [[https://github.com/rocky/python3-trepan][trepan3k]]                  | CPython 3     | ~realgud:trepan3k~     | [[https://pypi.org/project/trepan3k/][Python 3 trepanning debugger]]                                                                       |
+| [[https://xdebug.org/][xdebug]]                     | PHP           | ~realgud:xdebug~        | [[https://xdebug.org/docs/dbgpClient][xdebug cli debugger]]                                                                                           |
 | [[https://github.com/rocky/zshdb/wiki][zshdb]]                     | zsh           | ~realgud:zshdb~        | Zsh                                                                                                |
 
 /Note: there are aliases on invocations to the names without the "realgud:" prefix where this won't conflict with another name. For example, you can use "trepan.pl" instead of "realgud:trepan.pl". However for gdb, you must use "realgud:gdb" as there is already another Emacs command "gdb"./
