@@ -142,7 +142,7 @@ Some programs like `remake` however have an additional switch like `-C` that all
 
 With regards to a command-buffers's current working direcotry, there one additional detail to pay attention to: when the command buffer is *reused*.
 
-Often whagt happes is that you may find yourself running the debugger on a given program over and over again, even if the debugger has a "restart" or "run" command to do this without leaving the existing session.
+Often what happens is that you may find yourself running the debugger on a given program over and over again, even if the debugger has a "restart" or "run" command to do this without leaving the existing session.
 
 When this happens, rather than create fresh new buffers for each invocation, `realgud uses` the last one if there is one that matches the name it created automatically. That makes it easier to look at past history or find breakpoints settings that you may want to reissue.
 
