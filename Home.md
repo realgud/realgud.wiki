@@ -13,6 +13,7 @@ Welcome to the GNU Emacs realgud wiki!
   * [[gdb notes]]
   * [[pdb ipdb notes]]
   * [[jdb notes]]
+  * [[lldb nodes]]
   * [[node-debug notes]]
   * [[node-inspect notes]]
 * [[spacemacs]]
